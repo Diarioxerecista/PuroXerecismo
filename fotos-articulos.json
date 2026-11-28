@@ -129,11 +129,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 60%"
   },
-  "art135": {
-    "foto": "fotos/publicadas/xerez-antoniano-j11-segovia-banda.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 30%"
-  },
   "art136": {
     "foto": "fotos/publicadas/xerez-antoniano-j11-grada-visitante-jueza.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -214,6 +209,10 @@
   },
   "art153": {
     "foto": "fotos/publicadas/xerez-antoniano-j11-isma-conduce.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art154": {
+    "foto": "fotos/publicadas/xerez-donbenito-j3-chapin-grada.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   }
 }

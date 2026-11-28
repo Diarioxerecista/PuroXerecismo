@@ -586,24 +586,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/cronicas/2026-11/el-xerez-suma-cuatro-victorias-seguidas-y-se-acerca-a-la-segunda-plaza/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-contento-con-el-crecimiento-del-equipo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-contento-con-el-crecimiento-del-equipo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-pleased-with-the-teams-growth/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-contento-con-el-crecimiento-del-equipo/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-pleased-with-the-teams-growth/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-contento-con-el-crecimiento-del-equipo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-pleased-with-the-teams-growth/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-contento-con-el-crecimiento-del-equipo/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/insultos-machistas-en-el-pedro-garrido/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -944,5 +926,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-win-in-seville-and-leave-xerez-six-points-off-the-top/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
   </url>
 </urlset>
