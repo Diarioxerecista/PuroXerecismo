@@ -1043,10 +1043,7 @@
   },
   "art136": {
     "fecha": "2026-11-16",
-    "categoria": [
-      "opinion",
-      "noticia"
-    ],
+    "categoria": "opinion",
     "eyebrow": "Opinion · Analysis",
     "title": "Sexist abuse at the Pedro Garrido",
     "lead": "What was shouted at the assistant referee during Xerez CD - Antoniano cannot be left as a footnote to the match. It is a disgrace, and football cannot keep looking the other way.",
@@ -1398,6 +1395,20 @@
       "<figure class=\"cc-fig\"><img src=\"fotos/publicadas/xerez-linares-j13-camiseta-sandro.jpg\" alt=\"Jaime Fernández and Raúl López hold up a shirt on the Chapín pitch reading Nunca te olvidaré, te quiero tete\" loading=\"lazy\"><figcaption><b>\"I will never forget you\".</b> Jaime Fernández and Raúl López with the shirt dedicated to their friend Sandro. <i>Photo: Diario Xerecista</i></figcaption></figure>",
       "📸 <a href=\"/en/la-foto-del-partido/\">Photo of the match: being where no one else is</a>",
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\">=</span><span class=\"cc-pos\">2nd</span><p><b>Xerez stay second</b> with 24 points and six straight wins. They are level with Estepona, ahead on goal difference, and four points behind leaders Recreativo de Huelva, who drew at Marbella.<small>Table after matchday 13 (Betis B still have their postponed game against Tenerife B to play)</small></p></div>"
+    ]
+  },
+  "art156": {
+    "fecha": "2026-11-30",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Injuries",
+    "title": "Fali undergoes successful surgery on his meniscus horn",
+    "lead": "The Xerez CD centre-back underwent successful surgery last week on the complex tear of the posterior horn of the lateral meniscus in his right knee. He now begins a recovery that, according to the club's medical report, will keep him out for between eight and twelve weeks.",
+    "body": [
+      "Fali has already been through the operating theatre. The 33-year-old Valencian defender successfully underwent surgery last week on the injury he picked up in the final training session before the match against Atlético Central. Since then he has missed the games against Atlético Central and Linares Deportivo.",
+      "<strong>Eight to twelve weeks out</strong>",
+      "Going by the timescale in the medical report, Fali could return between mid-January and mid-February. Until then he will miss, at the very least, the matches against Las Palmas Atlético, Sevilla Atlético, Mijas Las Lagunas and Salerm Puente Genil.",
+      "<strong>Segovia turns to his squad depth</strong>",
+      "Without one of his regulars at the heart of the defence, Xerez have kept on winning: Abel Segovia's side beat Linares 1-0 at Chapín on Sunday and are second, level on 24 points with Estepona. Their next match is on Sunday 6 December, at 12:30, away to Las Palmas Atlético."
     ]
   }
 }

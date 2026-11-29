@@ -218,5 +218,10 @@
   "art155": {
     "foto": "fotos/publicadas/xerez-linares-j13-celebracion-zequi.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art156": {
+    "foto": "fotos/publicadas/fali-abrazo-companero-archivo.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 25%"
   }
 }
