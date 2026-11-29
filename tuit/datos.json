@@ -1,17 +1,17 @@
 {
-  "clave": "2026-11-22 C. Atlético Central - Xerez CD",
-  "fecha": "2026-11-22",
-  "jornada": "J12",
-  "local": "C. Atlético Central",
-  "visitante": "Xerez CD",
-  "gl": 0,
-  "gv": 2,
+  "clave": "2026-11-29 Xerez CD - Linares Deportivo",
+  "fecha": "2026-11-29",
+  "jornada": "J13",
+  "local": "Xerez CD",
+  "visitante": "Linares Deportivo",
+  "gl": 1,
+  "gv": 0,
   "goles": [],
   "copa": false,
   "ganaXerez": true,
-  "foto": "fotos/publicadas/tamaraceite-xerez-j9-chuma-saludo.jpg",
+  "foto": "fotos/publicadas/xerez-badajoz-j2-gol-badajoz.jpg",
   "origenFoto": "archivo",
-  "texto": "✅ FINAL | Atlético Central 0-2 Xerez CD\n\nVictoria del Xerez CD 💙\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
-  "generado": "22/11/2026 13:55",
-  "v": "20261122135559"
+  "texto": "✅ FINAL | Xerez CD 1-0 Linares Deportivo\n\nVictoria del Xerez CD 💙\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
+  "generado": "29/11/2026 19:57",
+  "v": "20261129195707"
 }
