@@ -1,6 +1,18 @@
 {
   "fotos": [
     {
+      "jornada": 13,
+      "fecha": "2026-11-29",
+      "partido": "Xerez CD 1-0 Linares",
+      "foto": "fotos/publicadas/xerez-linares-j13-zequi-cielo.jpg",
+      "objectPosition": "center 40%",
+      "titulo": "Estar donde no está nadie",
+      "pie": "Zequi señala al cielo tras marcar el gol de la victoria ante el Linares en Chapín, bajo el atardecer y los focos del estadio.",
+      "titulo_en": "Being where no one else is",
+      "pie_en": "Zequi points to the sky after scoring the winning goal against Linares at Chapín, under the sunset and the stadium floodlights.",
+      "cronica": "art155"
+    },
+    {
       "jornada": 12,
       "fecha": "2026-11-22",
       "partido": "At. Central 0-2 Xerez CD",
