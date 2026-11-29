@@ -74,7 +74,8 @@ def page(en):
         txt = (f'<div class="fp-txt"><span class="fp-et">{e(lab)}</span><h2>{e(tit)}</h2><p>{e(pie)}</p>'
                f'<small>{T("Foto: Diario Xerecista", "Photo: Diario Xerecista")} · {fecha(f["fecha"], en)}</small>{cr}</div>')
         if i == 0:
-            texto_x = f"📸 {titulo} · {T('Jornada', 'Matchday')} {f['jornada']}: {tit}\n\n{url}\n\n#XerezCD"
+            # ?j=N: enlace distinto cada semana para que X no reutilice la tarjeta de la foto anterior
+            texto_x = f"📸 {titulo} · {T('Jornada', 'Matchday')} {f['jornada']}: {tit}\n\n{url}?j={f['jornada']}\n\n#XerezCD"
             share = 'https://x.com/intent/tweet?text=' + urllib.parse.quote(texto_x, safe='')
             txt = txt[:-6] + f'<a class="fp-x-btn share-x-btn" href="{share}" target="_blank" rel="noopener">{T("Compartir en 𝕏", "Share on 𝕏")}</a></div>'
         cards.append(f'<article class="{"fp-dest" if i == 0 else "fp-card"}">{img}{txt}</article>')
