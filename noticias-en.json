@@ -1058,19 +1058,6 @@
       "Football, and our stands too, must be a place where any woman can be, cheer or referee without having to put up with this. It cannot be tolerated."
     ]
   },
-  "art137": {
-    "fecha": "2026-11-17",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Tickets",
-    "title": "Xerez receive 500 tickets at 11 euros for the game at Atlético Central",
-    "lead": "Under-12s will get in free for Sunday's Segunda RFEF Matchday 12 game, which kicks off at 12:00 in Alcalá de Guadaíra.",
-    "body": [
-      "Xerez CD have received a first batch of 500 tickets for next Sunday's game, on 22 November, away to Atlético Central. Each ticket costs 11 euros in advance, and under-12s will get in free. The club has announced that the number of tickets could be increased depending on demand.",
-      "Tickets are on sale at the club offices, Monday to Friday, from 10:30 to 13:30 and in the afternoon from 17:00. Anyone buying at the ground on match day will pay 16 euros.",
-      "<strong>Four wins in a row</strong>",
-      "The Group IV Segunda RFEF Matchday 12 game kicks off at 12:00 at the Nuevo Estadio Ciudad de Alcalá, in Alcalá de Guadaíra. Xerez arrive in fifth place, with 18 points and four wins in a row, after beating Antoniano 2-0. Atlético Central are eleventh, with 15 points."
-    ]
-  },
   "art138": {
     "fecha": "2026-11-17",
     "categoria": "noticia",
@@ -1409,6 +1396,21 @@
       "Going by the timescale in the medical report, Fali could return between mid-January and mid-February. Until then he will miss, at the very least, the matches against Las Palmas Atlético, Sevilla Atlético, Mijas Las Lagunas and Salerm Puente Genil.",
       "<strong>Segovia turns to his squad depth</strong>",
       "Without one of his regulars at the heart of the defence, Xerez have kept on winning: Abel Segovia's side beat Linares 1-0 at Chapín on Sunday and are second, level on 24 points with Estepona. Their next match is on Sunday 6 December, at 12:30, away to Las Palmas Atlético."
+    ]
+  },
+  "art157": {
+    "fecha": "2026-12-01",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Group IV",
+    "title": "Xerez, the meanest defence in the group: four consecutive clean sheets",
+    "lead": "Xerez CD have conceded just seven goals in thirteen matchdays and are the meanest defence in Group IV of Segunda RFEF. Abel Segovia's side have gone four games in a row without conceding and have kept their goal intact for more than 380 minutes.",
+    "body": [
+      "The last time Xerez conceded was on 1 November, away to Tamaraceite. Andrés Rivero scored the only goal for the Canary Islands side in the 65th minute of a 1-3 Xerez win. Since then, four games and four clean sheets: 0-4 against Atlético Sanluqueño, 2-0 against Antoniano, 0-2 away to Atlético Central and 1-0 against Linares Deportivo on Sunday at Chapín.",
+      "In goal, Carlos Pantoja has started all four games, behind a solid and reliable defence.",
+      "<strong>Seven goals in thirteen matchdays</strong>",
+      "With seven goals against, Xerez have conceded fewer than any other side in the group. Betis B are next with eight, albeit with a game in hand. The leaders, Recreativo de Huelva, have conceded ten. In all, Segovia's side have kept a clean sheet in seven of their thirteen league matches.",
+      "<strong>Six wins in a row</strong>",
+      "Their defensive solidity has gone hand in hand with results. Xerez have strung together six consecutive league wins since the 1-0 against Marbella on 25 October. They are second on 24 points, level with Estepona and four behind Recreativo. They have done it even without Fali, one of their regulars at the heart of the defence, who underwent meniscus surgery last week. On Sunday 6 December, at 12:30, the team defend their run away to Las Palmas Atlético."
     ]
   }
 }

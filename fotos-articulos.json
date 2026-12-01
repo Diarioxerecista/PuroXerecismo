@@ -133,10 +133,6 @@
     "foto": "fotos/publicadas/xerez-antoniano-j11-grada-visitante-jueza.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   },
-  "art137": {
-    "foto": "fotos/publicadas/xerez-cd-tienda-oficial-apertura.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art138": {
     "foto": "fotos/publicadas/recreativo-xerez-j4-disputa-cesped.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
@@ -223,5 +219,9 @@
     "foto": "fotos/publicadas/fali-abrazo-companero-archivo.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 25%"
+  },
+  "art157": {
+    "foto": "fotos/publicadas/xerez-donbenito-j3-pantoja-parada.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
   }
 }

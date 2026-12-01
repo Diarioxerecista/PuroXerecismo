@@ -1058,19 +1058,6 @@
       "El fútbol, y también nuestras gradas, tienen que ser un lugar donde cualquier mujer pueda estar, animar o arbitrar sin tener que aguantar esto. No se puede consentir."
     ]
   },
-  "art137": {
-    "fecha": "2026-11-17",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Entradas",
-    "title": "El Xerez recibe 500 entradas a 11 euros para el partido en el campo del Atlético Central",
-    "lead": "Los menores de 12 años entrarán gratis al partido del domingo, de la jornada 12 de Segunda RFEF, que empezará a las 12:00 en Alcalá de Guadaíra.",
-    "body": [
-      "El Xerez CD ha recibido una primera remesa de 500 entradas para el partido del próximo domingo, 22 de noviembre, en el campo del Atlético Central. Cada localidad cuesta 11 euros en venta anticipada, y los menores de 12 años podrán entrar gratis. El club ha anunciado que el número de entradas podría ampliarse según la demanda.",
-      "Las entradas se venden en la sede del club, de lunes a viernes, de 10:30 a 13:30 y por la tarde a partir de las 17:00. Quien la compre en taquilla el mismo día del partido pagará 16 euros.",
-      "<strong>Cuatro victorias seguidas</strong>",
-      "El partido, de la jornada 12 del Grupo IV de Segunda RFEF, empezará a las 12:00 en el Nuevo Estadio Ciudad de Alcalá, en Alcalá de Guadaíra. El Xerez llega quinto, con 18 puntos y cuatro victorias seguidas, después de ganar 2-0 al Antoniano. El Atlético Central es undécimo, con 15 puntos."
-    ]
-  },
   "art138": {
     "fecha": "2026-11-17",
     "categoria": "noticia",
@@ -1409,6 +1396,21 @@
       "Con los plazos del parte médico, Fali podría volver entre mediados de enero y mediados de febrero. Hasta entonces se perderá, como mínimo, los partidos ante Las Palmas Atlético, Sevilla Atlético, Mijas Las Lagunas y Salerm Puente Genil.",
       "<strong>Segovia tira de fondo de armario</strong>",
       "Sin uno de sus fijos en el eje de la defensa, el Xerez ha seguido ganando: el equipo de Abel Segovia derrotó el domingo al Linares (1-0) en Chapín y es segundo, empatado a 24 puntos con el Estepona. El próximo partido es el domingo 6 de diciembre, a las 12:30, en el campo de Las Palmas Atlético."
+    ]
+  },
+  "art157": {
+    "fecha": "2026-12-01",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Grupo IV",
+    "title": "El Xerez, el equipo menos goleado del grupo: cuatro porterías a cero consecutivas",
+    "lead": "El Xerez CD solo ha encajado siete goles en trece jornadas y es el equipo menos goleado del Grupo IV de Segunda RFEF. El conjunto de Abel Segovia suma cuatro partidos seguidos sin recibir un gol y lleva más de 380 minutos con la portería a cero.",
+    "body": [
+      "La última vez que el Xerez encajó un gol fue el 1 de noviembre, en el campo del Tamaraceite. Andrés Rivero marcó en el minuto 65 el único tanto canario en la victoria xerecista por 1-3. Desde entonces, cuatro partidos y cuatro porterías a cero: 0-4 ante el Atlético Sanluqueño, 2-0 ante el Antoniano, 0-2 en el campo del Atlético Central y 1-0 ante el Linares Deportivo, el domingo en Chapín.",
+      "Bajo palos, Carlos Pantoja ha sido titular en los cuatro encuentros, por delante de una defensa sólida y segura.",
+      "<strong>Siete goles en trece jornadas</strong>",
+      "Con siete goles en contra, el Xerez es el equipo que menos ha encajado del grupo. Le sigue el Betis B, con ocho, aunque con un partido menos. El líder, el Recreativo de Huelva, ha recibido diez. En total, el equipo de Segovia ha dejado su portería a cero en siete de los trece partidos de liga.",
+      "<strong>Seis victorias seguidas</strong>",
+      "La solidez defensiva va de la mano de los resultados. El Xerez encadena seis victorias consecutivas en liga desde el 1-0 ante el Marbella del 25 de octubre. Es segundo con 24 puntos, empatado con el Estepona y a cuatro del Recreativo. Lo ha conseguido incluso sin Fali, uno de sus fijos en el centro de la defensa, operado la semana pasada del menisco. El domingo 6 de diciembre, a las 12:30, el equipo defiende la racha en el campo de Las Palmas Atlético."
     ]
   }
 }
