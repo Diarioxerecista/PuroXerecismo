@@ -1058,20 +1058,6 @@
       "Football, and our stands too, must be a place where any woman can be, cheer or referee without having to put up with this. It cannot be tolerated."
     ]
   },
-  "art138": {
-    "fecha": "2026-11-17",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Tickets",
-    "title": "Anger in Huelva over Atlético Central ticket prices for the game against Xerez",
-    "lead": "Atlético Central will charge Xerez fans 11 euros for Sunday's game. They asked Recreativo supporters for 20 on the opening matchday of the league and, after complaints, settled on 15.",
-    "body": [
-      "Atlético Central's ticket prices for Xerez CD supporters have caused anger in Huelva, according to Huelva Información. Xerez fans will pay 11 euros in advance for Sunday's game, on 22 November at the Ciudad de Alcalá, and 16 at the ground on match day. Under-12s will get in free on showing their ID card. In addition, Xerez have received a first batch of 500 tickets, which could be increased depending on demand.",
-      "<strong>What happened in August</strong>",
-      "On the opening matchday of the league, Atlético Central priced tickets for Recreativo de Huelva fans at 20 euros, and children aged up to 11 also had to pay. Recre tried to get the price lowered without success, and publicly criticised it as above the Segunda RFEF average for away supporters. Many of their fans stayed at home.",
-      "In the end, Atlético Central cut the general ticket to 15 euros. They justified the price by saying that clubs in this category, and especially loss-making projects like theirs, depend heavily on ticket sales.",
-      "In Huelva, the difference in treatment has drawn attention, all the more so as these are two of the biggest fan bases in Group IV."
-    ]
-  },
   "art139": {
     "fecha": "2026-11-18",
     "categoria": "noticia",
@@ -1435,6 +1421,23 @@
       "<strong>Seventeen years on</strong>",
       "That night the scoreline went Barça's way, but the memory belongs to Xerez. Today the team are fighting in Segunda RFEF to grow again, and those who were at Chapín on that 2 December still treasure the image of the European champions struggling to win in Jerez.",
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\">=</span><span class=\"cc-pos\">20th</span><p><b>Xerez remain bottom</b> of the Primera División. With the win, Barcelona move five points clear of Real Madrid.<small>Table after matchday 15 of the 2009/10 season</small></p></div>"
+    ]
+  },
+  "art159": {
+    "fecha": "2026-12-03",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Matchday 14",
+    "title": "Estepona-Recreativo, a key clash at the top of the group three matchdays from the halfway point",
+    "lead": "The leaders, unbeaten since the first matchday, visit Estepona, who arrive on the back of four straight wins. Xerez CD, second, play on Sunday in Las Palmas against a side that have won two of their last three games.",
+    "body": [
+      "After this 14th matchday there will be three left to close the first half of the season, and the sides expected to be at the top are taking up their positions. Recreativo de Huelva lead with 28 points. Four behind, on 24, are Xerez CD and Estepona, with Ciudad de Lucena and Badajoz pressing from behind on 23.",
+      "<strong>A game that could give the leaders breathing space</strong>",
+      "The standout game of the matchday is in Estepona. El Decano have not lost since the first matchday, when they were beaten away to Atlético Central (2-0), and have gone twelve games unbeaten since. They will face one of the in-form sides in the group. Estepona have won their last four games: at home to Tamaraceite (5-0), away to Mijas Las Lagunas (3-4), at home to Sevilla Atlético (4-0) and away to Las Palmas Atlético (1-2).",
+      "If they win, Recreativo would consolidate their hold on first place, seven points ahead of Estepona. If Estepona win, they would be just one point behind the leaders.",
+      "<strong>Lucena, the surprise package</strong>",
+      "The surprise of the season so far is Ciudad de Lucena. They are fourth on 23 points (six wins, five draws and two defeats), just one point off second place. On Sunday they host Sevilla Atlético.",
+      "<strong>Xerez, no room for complacency in Las Palmas</strong>",
+      "Xerez CD visit Las Palmas Atlético on Sunday at 12:30 (Spanish mainland time), with the chance to keep pace with the leaders. The Canary Islands reserve side are sixteenth on 11 points, but arrive in better shape than the table suggests. They have won two of their last three games: at home to Ciudad de Lucena (4-3) and away to Mijas Las Lagunas (0-3). On the last matchday they lost at home to Estepona (1-2)."
     ]
   }
 }
