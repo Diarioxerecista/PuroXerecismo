@@ -1058,18 +1058,6 @@
       "El fútbol, y también nuestras gradas, tienen que ser un lugar donde cualquier mujer pueda estar, animar o arbitrar sin tener que aguantar esto. No se puede consentir."
     ]
   },
-  "art139": {
-    "fecha": "2026-11-18",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Entradas",
-    "title": "El Xerez agota las primeras 500 entradas para el partido ante el Atlético Central y pone a la venta otras 500",
-    "lead": "La afición xerecista ha respondido en un solo día al primer paquete de localidades para el partido del domingo en Alcalá de Guadaíra.",
-    "body": [
-      "El Xerez CD ha agotado las primeras 500 entradas que le envió el Atlético Central para el partido del domingo 22 de noviembre, a las 12:00, en el Ciudad de Alcalá. Las localidades se vendieron en un solo día en la sede del club, que ya ha puesto a la venta otras 500.",
-      "El Atlético Central podría facilitar al Xerez hasta 1.500 entradas, y el club seguirá pidiendo más en función de la demanda.",
-      "Las entradas cuestan 11 euros en venta anticipada y 16 en taquilla el día del partido. Los menores de 12 años entran gratis presentando el DNI."
-    ]
-  },
   "art140": {
     "fecha": "2026-11-19",
     "categoria": "noticia",
@@ -1438,6 +1426,23 @@
       "La sorpresa de lo que va de temporada es el Ciudad de Lucena. Es cuarto con 23 puntos (seis victorias, cinco empates y dos derrotas), a solo un punto de la segunda plaza. El domingo recibe al Sevilla Atlético.",
       "<strong>El Xerez, sin confiarse en Las Palmas</strong>",
       "El Xerez CD visita el domingo a Las Palmas Atlético a las 12:30 (hora peninsular), con la oportunidad de seguir pegado al líder. El filial canario es decimosexto con 11 puntos, pero llega mejor de lo que dice la clasificación. Ha ganado dos de sus tres últimos partidos: en casa ante el Ciudad de Lucena (4-3) y en el campo del Mijas Las Lagunas (0-3). En la última jornada perdió en casa ante el Estepona (1-2)."
+    ]
+  },
+  "art160": {
+    "fecha": "2026-12-03",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Balance del mes",
+    "title": "El noviembre perfecto del Xerez: cinco victorias, doce goles a favor y uno en contra",
+    "lead": "El Xerez CD ha cerrado noviembre con pleno de victorias. El equipo de Abel Segovia ha ganado sus cinco partidos de liga del mes, con 15 puntos de 15, doce goles a favor y uno solo en contra, y se ha asentado en la segunda plaza del Grupo IV.",
+    "body": [
+      "El mes empezó el 1 de noviembre en Gran Canaria. En el campo del Tamaraceite (1-3), Zeki, Chuma y Guille encarrilaron el triunfo y el Xerez se reencontró con el gol. Andrés Rivero marcó el tanto local en el minuto 65, el único que encajaría el equipo en todo el mes.",
+      "Una semana después llegó la goleada en El Palmar ante el Atlético Sanluqueño (0-4). Julito firmó un hat-trick (52', 77' y 78') y Jaime López marcó el otro gol (76').",
+      "<strong>Dos victorias sin encajar, dentro y fuera</strong>",
+      "El 15 de noviembre, en el Pedro Garrido, el Xerez derrotó al Antoniano (2-0) con goles de Ismael y Mario antes del descanso. El 22, en el campo del Atlético Central (0-2), Chacartegui y Zeki resolvieron el partido en la primera parte.",
+      "El mes se cerró el 29 en Chapín ante el Linares Deportivo (1-0), con un gol de Zeki en el minuto 15.",
+      "<strong>Zeki y Julito, los goleadores del mes</strong>",
+      "Zeki, con tres goles, y Julito, con otros tres, lideraron la producción ofensiva de un mes en el que marcaron ocho jugadores distintos. Atrás, el equipo cerró noviembre con cuatro porterías a cero consecutivas.",
+      "Con este pleno, el Xerez es segundo con 24 puntos, empatado con el Estepona y a cuatro del líder, el Recreativo de Huelva. El equipo abre diciembre el domingo 6, a las 12:30, en el campo de Las Palmas Atlético."
     ]
   }
 }

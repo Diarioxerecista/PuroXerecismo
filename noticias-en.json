@@ -1058,18 +1058,6 @@
       "Football, and our stands too, must be a place where any woman can be, cheer or referee without having to put up with this. It cannot be tolerated."
     ]
   },
-  "art139": {
-    "fecha": "2026-11-18",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Tickets",
-    "title": "Xerez sell out first 500 tickets for Atlético Central game and put another 500 on sale",
-    "lead": "Xerez supporters snapped up the first batch of tickets for Sunday's game in Alcalá de Guadaíra in a single day.",
-    "body": [
-      "Xerez CD have sold out the first 500 tickets sent by Atlético Central for Sunday's game, on 22 November at 12:00 at the Ciudad de Alcalá. The tickets were sold in a single day at the club offices, and the club has already put another 500 on sale.",
-      "Atlético Central could make up to 1,500 tickets available to Xerez, and the club will keep asking for more depending on demand.",
-      "Tickets cost 11 euros in advance and 16 at the ground on match day. Under-12s get in free on showing their ID card."
-    ]
-  },
   "art140": {
     "fecha": "2026-11-19",
     "categoria": "noticia",
@@ -1438,6 +1426,23 @@
       "The surprise of the season so far is Ciudad de Lucena. They are fourth on 23 points (six wins, five draws and two defeats), just one point off second place. On Sunday they host Sevilla Atlético.",
       "<strong>Xerez, no room for complacency in Las Palmas</strong>",
       "Xerez CD visit Las Palmas Atlético on Sunday at 12:30 (Spanish mainland time), with the chance to keep pace with the leaders. The Canary Islands reserve side are sixteenth on 11 points, but arrive in better shape than the table suggests. They have won two of their last three games: at home to Ciudad de Lucena (4-3) and away to Mijas Las Lagunas (0-3). On the last matchday they lost at home to Estepona (1-2)."
+    ]
+  },
+  "art160": {
+    "fecha": "2026-12-03",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Monthly review",
+    "title": "Xerez's perfect November: five wins, twelve goals scored and one conceded",
+    "lead": "Xerez CD have ended November with a perfect record. Abel Segovia's side won all five of their league games this month, taking 15 points out of 15, scoring twelve goals and conceding just one, and have settled into second place in Group IV.",
+    "body": [
+      "The month began on 1 November in Gran Canaria. Away to Tamaraceite (1-3), Zeki, Chuma and Guille set up the win and Xerez rediscovered their scoring touch. Andrés Rivero got the home side's goal in the 65th minute, the only one the team would concede all month.",
+      "A week later came the rout at El Palmar against Atlético Sanluqueño (0-4). Julito scored a hat-trick (52', 77' and 78') and Jaime López got the other goal (76').",
+      "<strong>Two wins without conceding, home and away</strong>",
+      "On 15 November, at the Pedro Garrido, Xerez beat Antoniano (2-0) with goals from Ismael and Mario before half-time. On the 22nd, away to Atlético Central (0-2), Chacartegui and Zeki settled the game in the first half.",
+      "The month closed on the 29th at Chapín against Linares Deportivo (1-0), with a Zeki goal in the 15th minute.",
+      "<strong>Zeki and Julito, the scorers of the month</strong>",
+      "Zeki, with three goals, and Julito, with another three, led the attack in a month in which eight different players found the net. At the back, the team ended November with four consecutive clean sheets.",
+      "After this perfect run, Xerez are second on 24 points, level with Estepona and four behind the leaders, Recreativo de Huelva. The team open December on Sunday 6, at 12:30, away to Las Palmas Atlético."
     ]
   }
 }
