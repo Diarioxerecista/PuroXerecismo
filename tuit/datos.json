@@ -1,17 +1,17 @@
 {
-  "clave": "2026-11-29 Xerez CD - Linares Deportivo",
-  "fecha": "2026-11-29",
-  "jornada": "J13",
-  "local": "Xerez CD",
-  "visitante": "Linares Deportivo",
+  "clave": "2026-12-06 Las Palmas Atlético - Xerez CD",
+  "fecha": "2026-12-06",
+  "jornada": "J14",
+  "local": "Las Palmas Atlético",
+  "visitante": "Xerez CD",
   "gl": 1,
-  "gv": 0,
+  "gv": 1,
   "goles": [],
   "copa": false,
-  "ganaXerez": true,
-  "foto": "fotos/publicadas/xerez-badajoz-j2-gol-badajoz.jpg",
+  "ganaXerez": false,
+  "foto": "fotos/publicadas/estepona-xerez-j1-saxofon.jpg",
   "origenFoto": "archivo",
-  "texto": "✅ FINAL | Xerez CD 1-0 Linares Deportivo\n\nVictoria del Xerez CD 💙\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
-  "generado": "29/11/2026 19:57",
-  "v": "20261129195707"
+  "texto": "✅ FINAL | Las Palmas Atlético 1-1 Xerez CD\n\nReparto de puntos\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
+  "generado": "06/12/2026 14:28",
+  "v": "20261206142818"
 }
