@@ -225,5 +225,10 @@
   "art160": {
     "foto": "fotos/publicadas/xerez-linares-j13-remate.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art161": {
+    "foto": "fotos/publicadas/las-palmas-atletico-xerez-j14-corner.jpg",
+    "creditoFoto": "Foto: Xerez CD",
+    "objectPosition": "center 30%"
   }
 }
