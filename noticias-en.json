@@ -1058,17 +1058,6 @@
       "Football, and our stands too, must be a place where any woman can be, cheer or referee without having to put up with this. It cannot be tolerated."
     ]
   },
-  "art140": {
-    "fecha": "2026-11-19",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Matchday 12",
-    "title": "Del Río and Santos, two of Xerez's promotion heroes, face their former club with Atlético Central",
-    "lead": "Both were part of the squad that took Xerez CD up to Segunda RFEF, and on Sunday they will be on the other side at the Ciudad de Alcalá.",
-    "body": [
-      "Next Sunday's game between Atlético Central and Xerez CD, at 12:00 in Alcalá de Guadaíra, will have a special edge. The Seville side include Del Río and Santos, two players who took part in Xerez's promotion to Segunda RFEF.",
-      "Now they will come up against their former team in Matchday 12 of Group IV. Xerez arrive in fifth place, with 18 points and four wins in a row. Atlético Central are eleventh, with 15 points."
-    ]
-  },
   "art141": {
     "fecha": "2026-11-19",
     "categoria": "opinion",
@@ -1479,6 +1468,23 @@
       "In the 80th minute Saúl had come on, a forward who joined from Tercera RFEF side Conil CF, playing again after recovering from an injury.",
       "The draw rescues a point, but leaves a bitter taste. These are the grounds where leagues are won and lost.",
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\" style=\"color:#b3262e\">▼</span><span class=\"cc-pos\">3rd</span><p><b>Xerez lose second place</b> after a win for Ciudad de Lucena, who are becoming the surprise package of the group. On 25 points, they are one behind Lucena and six behind the leaders, Recreativo de Huelva. Betis B, two points back, could push them down to fourth if they win their postponed game.<small>Table after matchday 14 (Betis B still have their postponed game against Tenerife B to play)</small></p></div>"
+    ]
+  },
+  "art162": {
+    "fecha": "2026-12-06",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Matchday 14",
+    "title": "Xerez lose second place after Ciudad de Lucena win",
+    "lead": "The blue-and-whites drop to third in Group IV. Ciudad de Lucena, the surprise package of the group, beat Sevilla Atlético 1-0 and moved one point above them.",
+    "body": [
+      "Xerez's draw away to Las Palmas Atlético (1-1), which ended their run of six straight wins, and Lucena's victory on Sunday evening have reshuffled the top of the table. The Córdoba side have 26 points, one more than Xerez, who have 25.",
+      "<strong>Lucena, the surprise package</strong>",
+      "Ciudad de Lucena are becoming the surprise package of the group. After 14 matchdays they have seven wins, five draws and only two defeats, with 24 goals scored and 16 conceded.",
+      "<strong>Recreativo pull away</strong>",
+      "The leaders, Recreativo de Huelva, won 0-1 away to Estepona and extend their lead: they have 31 points, six more than Xerez. Estepona, on 24, are fourth, one point behind the blue-and-whites.",
+      "<strong>The best defence</strong>",
+      "Despite losing second place, Xerez remain in the play-off places and still have the best defence in the group, having conceded just eight goals in 14 games.",
+      "Abel Segovia's side will have the chance to make up ground next Sunday, 13 December, at 11:30, away to Sevilla Atlético, on matchday 15."
     ]
   }
 }

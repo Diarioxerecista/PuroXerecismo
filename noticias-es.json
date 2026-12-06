@@ -1058,17 +1058,6 @@
       "El fútbol, y también nuestras gradas, tienen que ser un lugar donde cualquier mujer pueda estar, animar o arbitrar sin tener que aguantar esto. No se puede consentir."
     ]
   },
-  "art140": {
-    "fecha": "2026-11-19",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Jornada 12",
-    "title": "Del Río y Santos, dos protagonistas del ascenso del Xerez, se medirán a su exequipo con el Atlético Central",
-    "lead": "Ambos formaron parte de la plantilla que subió al Xerez CD a Segunda RFEF y el domingo estarán en el otro lado, en el Ciudad de Alcalá.",
-    "body": [
-      "El partido del próximo domingo entre el Atlético Central y el Xerez CD, a las 12:00 en Alcalá de Guadaíra, tendrá un componente especial. En las filas del conjunto sevillano militan Del Río y Santos, dos jugadores que participaron en el ascenso del Xerez a Segunda RFEF.",
-      "Ahora se reencontrarán con el que fue su equipo en la jornada 12 del Grupo IV. El Xerez llega quinto, con 18 puntos y cuatro victorias seguidas. El Atlético Central es undécimo, con 15 puntos."
-    ]
-  },
   "art141": {
     "fecha": "2026-11-19",
     "categoria": "opinion",
@@ -1479,6 +1468,23 @@
       "En el minuto 80 había entrado Saúl, delantero llegado del Conil CF de Tercera RFEF, que volvía a jugar tras superar una lesión.",
       "El empate salva un punto, pero deja una sensación amarga. Estos son los campos en los que se ganan y se pierden las ligas.",
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\" style=\"color:#b3262e\">▼</span><span class=\"cc-pos\">3.º</span><p><b>El Xerez pierde la segunda plaza</b> tras la victoria del Ciudad de Lucena, que se está convirtiendo en la gran revelación del grupo. Con 25 puntos, queda a uno del Lucena y a seis del líder, el Recreativo de Huelva. El Betis B, a dos puntos, podría hacerle caer al cuarto puesto si gana su partido aplazado.<small>Clasificación de la jornada 14 (el Betis B tiene pendiente el aplazado ante el Tenerife B)</small></p></div>"
+    ]
+  },
+  "art162": {
+    "fecha": "2026-12-06",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Jornada 14",
+    "title": "El Xerez pierde la segunda plaza tras la victoria del Ciudad de Lucena",
+    "lead": "El conjunto azulino cae al tercer puesto del Grupo IV. El Ciudad de Lucena, la gran revelación del grupo, ganó 1-0 al Sevilla Atlético y le supera por un punto.",
+    "body": [
+      "El empate del Xerez en el campo de Las Palmas Atlético (1-1), que cortó su racha de seis victorias consecutivas, y el triunfo del Lucena en la tarde del domingo han cambiado el orden en la zona alta. El equipo cordobés suma 26 puntos, uno más que el Xerez, que tiene 25.",
+      "<strong>El Lucena, la revelación</strong>",
+      "El Ciudad de Lucena se está convirtiendo en la gran revelación del grupo. Tras 14 jornadas suma siete victorias, cinco empates y solo dos derrotas, con 24 goles a favor y 16 en contra.",
+      "<strong>El Recreativo se escapa</strong>",
+      "El líder, el Recreativo de Huelva, ganó 0-1 en el campo del Estepona y amplía su ventaja: tiene 31 puntos, seis más que el Xerez. El Estepona, con 24, queda cuarto, a un punto de los azulinos.",
+      "<strong>La mejor defensa</strong>",
+      "Pese a perder la segunda plaza, el Xerez sigue en puestos de play off y mantiene la mejor defensa del grupo, con solo ocho goles encajados en 14 partidos.",
+      "El equipo de Abel Segovia tendrá la oportunidad de recuperar terreno el próximo domingo, 13 de diciembre, a las 11:30, en el campo del Sevilla Atlético, en la jornada 15."
     ]
   }
 }
