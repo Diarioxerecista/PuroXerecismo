@@ -138,11 +138,6 @@
     "creditoFoto": "Foto: Tadeáš Bednarz / Wikimedia Commons (CC BY-SA 4.0)",
     "objectPosition": "center 40%"
   },
-  "art142": {
-    "foto": "fotos/publicadas/estepona-xerez-j1-ocasion.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 40%"
-  },
   "art143": {
     "foto": "fotos/publicadas/xerez-antoniano-j11-amarilla.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
@@ -228,6 +223,10 @@
   },
   "art162": {
     "foto": "fotos/publicadas/clasificacion-j14-lucena-segundo.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art163": {
+    "foto": "fotos/publicadas/xerez-linares-j13-ruben-mesa.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   }
 }
