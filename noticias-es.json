@@ -1075,19 +1075,6 @@
       "Si de verdad creemos que el fútbol educa, el buen ejemplo tiene que verse, como mínimo, tanto como el malo. Tarjeta amarilla sí, tarjeta verde también."
     ]
   },
-  "art143": {
-    "fecha": "2026-11-20",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Enfermería",
-    "title": "Moi y Chuma, bajas del Xerez para visitar al Atlético Central",
-    "lead": "El central cumple sanción por la doble amarilla que vio ante el Antoniano, y el delantero sufre una microrrotura en el bíceps femoral que le tendrá fuera entre una y dos semanas.",
-    "body": [
-      "El Xerez CD no podrá contar con Moi ni con Chuma este domingo (12:00) en el Nuevo Estadio Ciudad de Alcalá, donde se enfrenta al Atlético Central en la duodécima jornada.",
-      "Moi fue expulsado en el minuto 50 del último partido, el 2-0 al Antoniano en Chapín, al ver la segunda amarilla por una falta en la frontal. Había visto la primera antes del descanso. Su ausencia obliga a recomponer el eje de la defensa.",
-      "Chuma, por su parte, sufre una microrrotura en el bíceps femoral de la pierna derecha. La lesión no es grave, pero le tendrá apartado de los terrenos de juego entre una y dos semanas. El delantero fue protagonista ante el Antoniano: provocó el penalti del 1-0 y dio el pase del 2-0 a Mario Peregrina antes de ser sustituido en el minuto 67.",
-      "El Xerez llega a Alcalá de Guadaíra con cuatro victorias seguidas y quinto en la clasificación con 18 puntos."
-    ]
-  },
   "art144": {
     "fecha": "2026-11-22",
     "categoria": [
@@ -1485,6 +1472,25 @@
       "La igualdad del grupo hace que el golaveraje particular pueda decidir puestos al final de la liga. Ahora mismo, el Xerez lo tiene en contra ante el Recreativo, el Lucena y el Badajoz, y a favor ante el Linares. Ante el Estepona, el Betis B y el Don Benito está igualado.",
       "El equipo de Abel Segovia tendrá que darle la vuelta a esta situación en la segunda vuelta. Recibirá en casa al Estepona (jornada 18), al Betis B (jornada 21) y al Recreativo (jornada 27), y visitará al Ciudad de Lucena (jornada 19), al Don Benito (jornada 22), al Linares Deportivo (jornada 32) y al Badajoz en la última jornada.",
       "Antes, el Xerez cierra la primera vuelta con tres partidos: en el campo del Sevilla Atlético (13 de diciembre), ante el Mijas Las Lagunas en casa (20 de diciembre) y en el campo del Salerm Puente Genil (10 de enero)."
+    ]
+  },
+  "art164": {
+    "fecha": "2026-12-08",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Jornada 15",
+    "title": "Galiano, el entrenador del Xerez la pasada temporada, se cruza con Abel Segovia en el Sevilla Atlético-Xerez",
+    "lead": "Diego Galiano, que dirigió al Xerez CD la pasada temporada, recibe el domingo a su exequipo al frente del Sevilla Atlético. Nunca ha perdido ante el Xerez como rival, y será su primer duelo en los banquillos ante Abel Segovia, actual técnico azulino.",
+    "body": [
+      "El Sevilla Atlético-Xerez CD de la jornada 15 se juega el domingo 13 de diciembre a las 11:30. El partido tiene un protagonista especial en el banquillo local: el jerezano Diego Galiano, que entrenó al Xerez en la temporada 2025-26.",
+      "<strong>Una temporada en el Xerez</strong>",
+      "Galiano llegó al Xerez en el verano de 2025, tras tres temporadas y media en el Atlético Antoniano. Con el conjunto azulino terminó cuarto en el Grupo IV de Segunda RFEF y se clasificó para el play off de ascenso a Primera Federación. Allí cayó en la primera eliminatoria ante la UB Conquense, tras empatar 1-1 en Chapín y 0-0 en Cuenca. Esa cuarta plaza dio al Xerez el billete para la Copa del Rey de esta temporada. En junio de 2026 fichó por el Sevilla Atlético, recién descendido a Segunda RFEF.",
+      "<strong>Invicto ante el Xerez</strong>",
+      "Antes de dirigirlo, Galiano se midió cinco veces al Xerez CD con el Atlético Antoniano y nunca perdió: dos victorias y tres empates. En Tercera Federación, en la temporada 2021-22, ya con Galiano en el banquillo lebrijano, empataron 1-1 en Jerez. En la 2022-23, la del título del Antoniano en el Grupo X, empataron 2-2 en Lebrija y 1-1 en Jerez. En Segunda RFEF, en la temporada 2024-25, la del debut del Xerez en la categoría, el Antoniano ganó los dos partidos: 1-0 en Lebrija y 1-2 en Jerez.",
+      "<strong>Primer cara a cara con Abel</strong>",
+      "No consta ningún enfrentamiento previo entre equipos de Galiano y de Abel Segovia. Sus trayectorias han ido por categorías o grupos distintos. Mientras Galiano dirigía al Antoniano, Abel entrenó al Antequera, al Atlético Sanluqueño y al Marbella. La pasada temporada, con Galiano en el Xerez, Abel empezó en el Numancia, en otro grupo. Los dos comparten, eso sí, un pasado como jugadores del Sevilla Atlético.",
+      "Abel Segovia llegó al banquillo azulino el 1 de octubre, tras la destitución de Xavi Molist. En liga suma siete victorias, dos empates y una derrota.",
+      "<strong>Dos equipos en momentos distintos</strong>",
+      "El Xerez llega tercero con 25 puntos, a seis del líder, el Recreativo de Huelva, y con la mejor defensa del grupo, con ocho goles encajados. El Sevilla Atlético es décimo con 17 puntos, 22 goles a favor y 23 en contra."
     ]
   }
 }

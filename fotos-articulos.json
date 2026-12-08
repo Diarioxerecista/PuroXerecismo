@@ -138,11 +138,6 @@
     "creditoFoto": "Foto: Tadeáš Bednarz / Wikimedia Commons (CC BY-SA 4.0)",
     "objectPosition": "center 40%"
   },
-  "art143": {
-    "foto": "fotos/publicadas/xerez-antoniano-j11-amarilla.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 30%"
-  },
   "art144": {
     "foto": "fotos/publicadas/atletico-central-xerez-j12-celebracion.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
@@ -228,5 +223,9 @@
   "art163": {
     "foto": "fotos/publicadas/xerez-linares-j13-ruben-mesa.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art164": {
+    "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-galiano-abel.jpg",
+    "creditoFoto": "Fotos: Sevilla FC / Diario Xerecista"
   }
 }
