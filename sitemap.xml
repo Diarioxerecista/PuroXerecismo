@@ -640,24 +640,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/cronicas/2026-11/un-xerez-intratable-se-afianza-en-la-zona-alta-de-la-tabla/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-superorgulloso-de-un-equipo-que-suple-las-bajas/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-superorgulloso-de-un-equipo-que-suple-las-bajas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-super-proud-of-a-team-that-covers-for-absences/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-superorgulloso-de-un-equipo-que-suple-las-bajas/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-super-proud-of-a-team-that-covers-for-absences/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-superorgulloso-de-un-equipo-que-suple-las-bajas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/abel-segovia-super-proud-of-a-team-that-covers-for-absences/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/abel-segovia-superorgulloso-de-un-equipo-que-suple-las-bajas/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/la-foto-del-partido/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1016,5 +998,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/galiano-el-entrenador-del-xerez-la-pasada-temporada-se-cruza-con-abel-segovia-en-el-sevilla-atletico-xerez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/galiano-xerezs-coach-last-season-faces-abel-segovia-in-sevilla-atletico-v-xerez/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/galiano-el-entrenador-del-xerez-la-pasada-temporada-se-cruza-con-abel-segovia-en-el-sevilla-atletico-xerez/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/chuma-suffers-a-myofascial-tear-in-the-biceps-femoris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/chuma-suffers-a-myofascial-tear-in-the-biceps-femoris/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/chuma-suffers-a-myofascial-tear-in-the-biceps-femoris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
   </url>
 </urlset>

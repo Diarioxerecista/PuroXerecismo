@@ -143,11 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art145": {
-    "foto": "fotos/publicadas/atletico-central-xerez-j12-abel-segovia.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 30%"
-  },
   "art146": {
     "foto": "fotos/publicadas/atletico-central-xerez-j12-duelo.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -227,5 +222,9 @@
   "art164": {
     "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-galiano-abel.jpg",
     "creditoFoto": "Fotos: Sevilla FC / Diario Xerecista"
+  },
+  "art165": {
+    "foto": "fotos/publicadas/betis-deportivo-xerez-j6-celebracion-chuma.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
   }
 }
