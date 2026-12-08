@@ -224,7 +224,9 @@
     "creditoFoto": "Fotos: Sevilla FC / Diario Xerecista"
   },
   "art165": {
-    "foto": "fotos/publicadas/betis-deportivo-xerez-j6-celebracion-chuma.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
+    "foto": "fotos/publicadas/lesion-chuma-biceps-femoral-es.jpg",
+    "creditoFoto": "Infografía: Diario Xerecista",
+    "fotoEn": "fotos/publicadas/lesion-chuma-biceps-femoral-en.jpg",
+    "creditoFotoEn": "Graphic: Diario Xerecista"
   }
 }
