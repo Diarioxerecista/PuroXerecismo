@@ -658,24 +658,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/la-foto-del-partido/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-golea-al-badajoz-y-el-xerez-escala-a-la-segunda-plaza/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-golea-al-badajoz-y-el-xerez-escala-a-la-segunda-plaza/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-thrash-badajoz-and-xerez-climb-to-second-place/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-golea-al-badajoz-y-el-xerez-escala-a-la-segunda-plaza/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-thrash-badajoz-and-xerez-climb-to-second-place/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-golea-al-badajoz-y-el-xerez-escala-a-la-segunda-plaza/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-thrash-badajoz-and-xerez-climb-to-second-place/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-golea-al-badajoz-y-el-xerez-escala-a-la-segunda-plaza/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1016,5 +998,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/chuma-suffers-a-myofascial-tear-in-the-biceps-femoris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/chuma-sufre-una-rotura-miofascial-en-el-biceps-femoral/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/sevilla-give-xerez-only-200-tickets-which-sell-out-in-minutes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/sevilla-give-xerez-only-200-tickets-which-sell-out-in-minutes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/sevilla-give-xerez-only-200-tickets-which-sell-out-in-minutes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
   </url>
 </urlset>

@@ -1115,28 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art146": {
-    "fecha": "2026-11-22",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Jornada 12",
-    "title": "El Recreativo golea al Badajoz y el Xerez escala a la segunda plaza",
-    "lead": "El líder endosó un 7-0 al Badajoz en la jornada más llamativa de la temporada, en la que el Xerez, con su quinta victoria consecutiva, se aupó a la segunda posición a falta de los dos partidos aplazados.",
-    "body": [
-      "El Recreativo de Huelva firmó el resultado de la duodécima jornada del Grupo IV de Segunda RFEF al golear por 7-0 al Badajoz en el Nuevo Colombino. El conjunto onubense suma 24 puntos con un partido menos y amplía su ventaja en lo más alto. El Badajoz, que llegaba tercero, cae hasta la séptima posición.",
-      "<strong>El Xerez, segundo</strong>",
-      "El Xerez CD aprovechó la jornada para escalar tres puestos, de la quinta a la segunda plaza, tras ganar por 0-2 al Atlético Central en el Ciudad de Alcalá con goles de Chacartegui y Zeki. Es su quinta victoria consecutiva. El equipo de Abel Segovia suma 21 puntos, los mismos que el Estepona y el Don Benito, a los que supera por diferencia de goles, y queda a tres del Recreativo.",
-      "La clasificación sigue siendo provisional porque faltan dos partidos aplazados. El Sevilla Atlético-Recreativo de Huelva, de la jornada 11, se juega el miércoles 25 de noviembre a las 18:00. Si gana, el líder podría ampliar su ventaja a seis puntos. El Betis B-Tenerife B, de la jornada 10, está previsto para el 3 de enero.",
-      "<strong>El Estepona no se detiene</strong>",
-      "El Estepona encadenó su tercera victoria consecutiva al golear por 4-0 al Sevilla Atlético, con goles de Yuste, Arriaza, Aguilar y Ariel. Antes había ganado por 5-0 al Tamaraceite y por 3-4 en Mijas. Es tercero con 21 puntos.",
-      "Por su parte, el Don Benito no pasó del empate a cero ante el Marbella y es cuarto. El Ciudad de Lucena empató a uno con el Betis Deportivo y cierra los puestos de play off con 20 puntos.",
-      "<strong>El Linares, próximo rival del Xerez</strong>",
-      "El Linares Deportivo, que el próximo domingo visita Chapín, ganó por 3-0 al Atlético Sanluqueño con goles de Juanma, Eu, de penalti, y Gascón. El conjunto jiennense suma ocho jornadas sin perder (cuatro victorias y cuatro empates) desde su derrota en la jornada 4 ante el Betis B. Es sexto con 20 puntos, uno menos que el Xerez.",
-      "<strong>Las Palmas Atlético toma aire</strong>",
-      "En la zona baja, Las Palmas Atlético logró su segunda victoria consecutiva al ganar por 0-3 en el campo del Mijas Las Lagunas, con goles de Cacho, de penalti, Aimar y Bomba. Con 11 puntos es decimoquinto. El Antoniano venció por 3-2 al Puente Genil con un gol de José Mari en el minuto 93 y suma 9 puntos. El Tenerife B ganó por 2-1 al Tamaraceite, colista con 6 puntos.",
-      "<strong>Resultados de la jornada 12</strong>",
-      "Tenerife B 2-1 Tamaraceite · Estepona 4-0 Sevilla Atlético · Atlético Central 0-2 Xerez CD · Don Benito 0-0 Marbella · Mijas Las Lagunas 0-3 Las Palmas Atlético · Antoniano 3-2 Puente Genil · Linares Deportivo 3-0 Atlético Sanluqueño · Ciudad de Lucena 1-1 Betis B · Recreativo de Huelva 7-0 Badajoz"
-    ]
-  },
   "art147": {
     "fecha": "2026-11-23",
     "categoria": "noticia",
@@ -1492,5 +1470,19 @@
       "Abel Segovia tendrá que rehacer su delantera para visitar el domingo 13 de diciembre (11:30) al Sevilla Atlético, en la jornada 15. Rubén Mesa, Zelu y Julito son las opciones en ataque."
     ],
     "v": 2
+  },
+  "art166": {
+    "fecha": "2026-12-09",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Jornada 15",
+    "title": "El Sevilla solo da 200 entradas al Xerez, que se agotan en minutos",
+    "lead": "El Sevilla Atlético solo ha dado 200 entradas al Xerez CD para el partido del domingo 13 de diciembre (11:30), de la jornada 15 del Grupo IV de Segunda RFEF. La afición azulina las agotó en cuestión de minutos.",
+    "body": [
+      "El cupo para la afición visitante se ha quedado muy corto para la demanda del xerecismo. Al agotarse tan rápido, buena parte de los aficionados que querían acompañar al equipo se ha quedado sin entrada.",
+      "<strong>De 1.500 a 200</strong>",
+      "La cifra contrasta con la de hace tres temporadas. En la 2023-24, cuando el Xerez CD visitó al Sevilla C en Tercera Federación, el club sevillista puso a disposición de la afición azulina 1.500 entradas. Ahora son 1.300 menos. Lejos quedan aquellas buenas relaciones entre el Xerez y el Sevilla.",
+      "<strong>Un partido con morbo</strong>",
+      "En el banquillo del Sevilla Atlético está Diego Galiano, que entrenó al Xerez la pasada temporada. El Xerez llega tercero con 25 puntos, a seis del líder, el Recreativo de Huelva. El filial sevillista es décimo con 17. Abel Segovia no podrá contar con Chuma, que tiene una rotura miofascial en el bíceps femoral."
+    ]
   }
 }
