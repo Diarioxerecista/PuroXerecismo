@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art147": {
-    "foto": "fotos/publicadas/sanluqueno-xerez-j10-peregrina-conduccion.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art148": {
     "foto": "fotos/publicadas/Noticia_moi.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -229,5 +225,9 @@
     "foto": "fotos/publicadas/sevilla-c-xerez-2023-24-aficion.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 60%"
+  },
+  "art167": {
+    "foto": "fotos/publicadas/xerez-donbenito-j3-chapin-grada.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
   }
 }

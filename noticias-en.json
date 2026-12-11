@@ -1115,21 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art147": {
-    "fecha": "2026-11-23",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Transfers",
-    "title": "Xerez tie down Mario Peregrina with an improved contract and a higher release clause",
-    "lead": "The club have agreed a new deal with the 22-year-old attacking midfielder from Huelva amid interest from Primera Federación sides. The move is expected to be made official in the coming hours.",
-    "body": [
-      "Xerez CD have tied down Mario Peregrina. According to our colleague David Sánchez of Diario de Jerez, the club agreed an improved contract for the midfielder a few days ago, including a significant rise in his release clause. The renewal is expected to be announced officially in the coming hours.",
-      "The club moved quickly in response to interest from several Primera Federación sides. According to journalist Ángel García, a reserve team from Group 2 of the third tier is keeping a close eye on the player. Although the club are confident Peregrina will finish the season at Chapín, they do not rule out a higher-division side paying the clause.",
-      "<strong>A key piece under Segovia</strong>",
-      "Peregrina, born in Minas de Riotinto (Huelva) in 2004, arrived this summer from Córdoba CF B after coming through the Real Betis academy. He did not start the season in the starting line-up, but since Abel Segovia took over he has become a regular. According to figures reported by Diario de Jerez, he has made seven consecutive starts and played 680 minutes across the league and the cup. Against Antoniano he scored his first league goal, and last Sunday in Alcalá de Guadaíra he was again one of the team's best players in his 66 minutes on the pitch.",
-      "The player himself played down the rumours a few days ago at a press conference, saying he was \"very calm, very happy here\" and focused on \"pushing upwards with Xerez\"."
-    ],
-    "v": 2
-  },
   "art148": {
     "fecha": "2026-11-23",
     "categoria": "noticia",
@@ -1483,6 +1468,29 @@
       "The figure contrasts with that of three seasons ago. In 2023-24, when Xerez CD visited Sevilla C in Tercera Federación, the Sevilla club made 1,500 tickets available to Xerez supporters. Now there are 1,300 fewer. Those good relations between Xerez and Sevilla seem a long way off.",
       "<strong>A game with an edge</strong>",
       "In the Sevilla Atlético dugout is Diego Galiano, who coached Xerez last season. Xerez arrive third on 25 points, six behind the leaders, Recreativo de Huelva. The Sevilla reserve side are tenth on 17. Abel Segovia will be without Chuma, who has a myofascial tear in the biceps femoris."
+    ]
+  },
+  "art167": {
+    "fecha": "2026-12-11",
+    "categoria": [
+      "opinion",
+      "noticia"
+    ],
+    "eyebrow": "Opinion · Analysis",
+    "title": "Telling the Xerez story needs support too",
+    "lead": "The Xerez CD Business Club ends the year with 53 companies and its own magazine. It is great news for the club. It is also a good moment to remember that there are people who report on Xerez every day, and do so practically alone.",
+    "body": [
+      "The Xerez CD Business Club held its Christmas gathering on Thursday. It had reasons to smile: since it was launched in May it has brought together 53 companies, brought digital advertising boards to Chapín and has just presented a free 60-page magazine. Those who have made it possible deserve congratulations. A club that attracts its city's business community is a stronger club, and that benefits every Xerez fan.",
+      "Precisely for that reason, this is a good moment to talk about something close to home.",
+      "<strong>A paper made by fans</strong>",
+      "Diario Xerecista was born this summer with a simple idea: that Xerez CD should have a media outlet devoted to it alone. Since then we have published a report on every match, the previews, the injuries, the league table, the squad and a live scoreboard on match days. All in Spanish and English, so that Xerez also reaches those who follow the club from abroad.",
+      "Behind it there is no big company and no paid newsroom. There are fans who give up their free time because they believe Xerez deserves to be covered properly, every week, win or lose.",
+      "<strong>The support that is missing</strong>",
+      "Today, the advertising space on our front page reads “Advertise here”. Barely a couple of businesses support us, and we will always be grateful to them. But a media outlet cannot survive on enthusiasm alone. Resources are needed to improve, to travel with the team, to take better photos and to reach more people.",
+      "We do not write this as a reproach to anyone. Every company decides where to invest, and it is logical that today the focus is on the club. We write it as an invitation.",
+      "<strong>An invitation</strong>",
+      "If you have a business in Jerez and want your brand to accompany Xerez in every match report, every live update and every front page, there is a place for you here. And if you are a fan, the best way to support us is to read us, share our stories and tell us what you think is missing.",
+      "Xerez are growing off the pitch, and that is great news. Hopefully those who tell the story can grow too."
     ]
   }
 }

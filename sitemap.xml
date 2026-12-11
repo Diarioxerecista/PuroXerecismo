@@ -658,24 +658,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/la-foto-del-partido/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/transfer-rumours-speed-up-mario-peregrinas-contract-renewal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/transfer-rumours-speed-up-mario-peregrinas-contract-renewal/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/transfer-rumours-speed-up-mario-peregrinas-contract-renewal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/la-rumorologia-acelera-la-renovacion-de-mario-peregrina/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1016,5 +998,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/sevilla-give-xerez-only-200-tickets-which-sell-out-in-minutes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-sevilla-solo-da-200-entradas-al-xerez-que-se-agotan-en-minutos/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/contar-el-xerez-tambien-necesita-apoyo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/contar-el-xerez-tambien-necesita-apoyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/telling-the-xerez-story-needs-support-too/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/contar-el-xerez-tambien-necesita-apoyo/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/telling-the-xerez-story-needs-support-too/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/contar-el-xerez-tambien-necesita-apoyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/telling-the-xerez-story-needs-support-too/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/contar-el-xerez-tambien-necesita-apoyo/"/>
   </url>
 </urlset>

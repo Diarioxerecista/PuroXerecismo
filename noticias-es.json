@@ -1115,21 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art147": {
-    "fecha": "2026-11-23",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Mercado",
-    "title": "El Xerez blinda a Mario Peregrina con una mejora de contrato y una cláusula más alta",
-    "lead": "El club azulino ha cerrado la renovación del mediapunta onubense, de 22 años, ante el interés de equipos de Primera Federación. Se espera que la operación se haga oficial en las próximas horas.",
-    "body": [
-      "El Xerez CD ha atado a Mario Peregrina. Según informa el compañero David Sánchez, de Diario de Jerez, el club cerró hace unos días una mejora del contrato del centrocampista que incluye una subida importante de su cláusula de rescisión. Se espera que la renovación se anuncie de forma oficial en las próximas horas.",
-      "La entidad azulina ha actuado con rapidez ante el interés de varios equipos de Primera Federación. Según apuntó el periodista Ángel García, un filial del Grupo 2 de la categoría de bronce sigue de cerca al jugador. Aunque en el club confían en que Peregrina termine la temporada en Chapín, no se descarta que un equipo de categoría superior pague la cláusula.",
-      "<strong>Pieza clave con Segovia</strong>",
-      "Peregrina, nacido en Minas de Riotinto (Huelva) en 2004, llegó este verano procedente del Córdoba CF B tras formarse en la cantera del Real Betis. No empezó la temporada como titular, pero con la llegada de Abel Segovia al banquillo se ha hecho fijo en el once. Según los datos que recoge Diario de Jerez, encadena siete titularidades consecutivas y suma 680 minutos entre Liga y Copa. Ante el Antoniano marcó su primer gol en liga y el pasado domingo, en Alcalá de Guadaíra, volvió a ser de los mejores del equipo en los 66 minutos que jugó.",
-      "El propio jugador quiso restar importancia a los rumores hace unos días, en rueda de prensa: aseguró estar \"muy tranquilo, muy contento aquí\" y centrado en \"tirar hacia arriba con el Xerez\"."
-    ],
-    "v": 2
-  },
   "art148": {
     "fecha": "2026-11-23",
     "categoria": "noticia",
@@ -1483,6 +1468,29 @@
       "La cifra contrasta con la de hace tres temporadas. En la 2023-24, cuando el Xerez CD visitó al Sevilla C en Tercera Federación, el club sevillista puso a disposición de la afición azulina 1.500 entradas. Ahora son 1.300 menos. Lejos quedan aquellas buenas relaciones entre el Xerez y el Sevilla.",
       "<strong>Un partido con morbo</strong>",
       "En el banquillo del Sevilla Atlético está Diego Galiano, que entrenó al Xerez la pasada temporada. El Xerez llega tercero con 25 puntos, a seis del líder, el Recreativo de Huelva. El filial sevillista es décimo con 17. Abel Segovia no podrá contar con Chuma, que tiene una rotura miofascial en el bíceps femoral."
+    ]
+  },
+  "art167": {
+    "fecha": "2026-12-11",
+    "categoria": [
+      "opinion",
+      "noticia"
+    ],
+    "eyebrow": "Opinión · Análisis",
+    "title": "Contar el Xerez también necesita apoyo",
+    "lead": "El Xerez CD Business Club cierra el año con 53 empresas y una revista propia. Es una gran noticia para el club. También es un buen momento para recordar que hay quien cuenta cada día lo que pasa en el Xerez, y lo hace prácticamente solo.",
+    "body": [
+      "El Xerez CD Business Club celebró el jueves su encuentro navideño. Lo hizo con motivos para sonreír: desde que nació en mayo ha reunido a 53 empresas, ha llevado las vallas digitales a Chapín y acaba de presentar una revista gratuita de 60 páginas. Hay que felicitar a quienes lo han hecho posible. Un club que atrae al tejido empresarial de su ciudad es un club más fuerte, y eso nos beneficia a todos los xerecistas.",
+      "Precisamente por eso, este es un buen momento para hablar de algo que nos toca de cerca.",
+      "<strong>Un periódico hecho por aficionados</strong>",
+      "Diario Xerecista nació este verano con una idea sencilla: que el Xerez CD tuviera un medio dedicado solo a él. Desde entonces hemos publicado la crónica de cada partido, las previas, las lesiones, la clasificación, la plantilla y un marcador en directo los días de partido. Todo en español y en inglés, para que el Xerez llegue también a quien lo sigue desde fuera.",
+      "Detrás no hay una gran empresa ni una redacción con nómina. Hay aficionados que dedican su tiempo libre porque creen que el Xerez merece ser contado bien, todas las semanas, gane o pierda.",
+      "<strong>El apoyo que falta</strong>",
+      "Hoy, en el espacio publicitario de nuestra portada se lee “Pon tu publicidad aquí”. Apenas un par de negocios nos acompañan, y les estaremos siempre agradecidos. Pero un medio no se sostiene solo con ilusión. Hacen falta medios para mejorar, para viajar con el equipo, para hacer mejores fotos y para llegar a más gente.",
+      "No escribimos esto como reproche a nadie. Cada empresa decide dónde invierte, y es lógico que hoy la mirada esté puesta en el club. Lo escribimos como una invitación.",
+      "<strong>Una invitación</strong>",
+      "Si tienes un negocio en Jerez y quieres que tu marca acompañe al Xerez en cada crónica, en cada directo y en cada portada, aquí tienes un sitio. Y si eres aficionado, la mejor forma de apoyarnos es leernos, compartir nuestras noticias y contarnos lo que echas en falta.",
+      "El Xerez crece fuera del campo, y eso es una gran noticia. Ojalá también puedan crecer quienes se dedican a contarlo."
     ]
   }
 }
