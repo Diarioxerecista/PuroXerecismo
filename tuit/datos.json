@@ -1,17 +1,17 @@
 {
-  "clave": "2026-12-06 Las Palmas Atlético - Xerez CD",
-  "fecha": "2026-12-06",
-  "jornada": "J14",
-  "local": "Las Palmas Atlético",
+  "clave": "2026-12-13 Sevilla Atlético - Xerez CD",
+  "fecha": "2026-12-13",
+  "jornada": "J15",
+  "local": "Sevilla Atlético",
   "visitante": "Xerez CD",
-  "gl": 1,
-  "gv": 1,
+  "gl": 0,
+  "gv": 0,
   "goles": [],
   "copa": false,
   "ganaXerez": false,
-  "foto": "fotos/publicadas/estepona-xerez-j1-saxofon.jpg",
+  "foto": "fotos/publicadas/xerez-badajoz-j2-disputa.jpg",
   "origenFoto": "archivo",
-  "texto": "✅ FINAL | Las Palmas Atlético 1-1 Xerez CD\n\nReparto de puntos\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
-  "generado": "06/12/2026 14:28",
-  "v": "20261206142818"
+  "texto": "✅ FINAL | Sevilla Atlético 0-0 Xerez CD\n\nReparto de puntos\n\n📲 diarioxerecista.es\n\n#XerezCD #SegundaRFEF",
+  "generado": "13/12/2026 13:23",
+  "v": "20261213132323"
 }
