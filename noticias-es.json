@@ -1115,22 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art148": {
-    "fecha": "2026-11-23",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Estadística",
-    "title": "El Xerez suma diez palos en las doce primeras jornadas de liga",
-    "lead": "El equipo azulino ha estrellado diez balones en la madera en lo que va de campeonato, una cifra que le ha costado puntos en el arranque de la temporada pese a que ahora es segundo en la clasificación.",
-    "body": [
-      "El Xerez CD ha enviado diez balones a los palos en las doce primeras jornadas del Grupo IV de Segunda RFEF. La madera se ha convertido en una compañera habitual del equipo azulino, al que le ha privado de goles y, en algunos partidos, de puntos.",
-      "<strong>Un arranque marcado por la madera</strong>",
-      "La mala fortuna llegó desde la primera jornada. En Estepona, Moi y Josete estrellaron sendos remates en el larguero en un partido que acabó 0-0. Julito también mandó un balón al palo, aunque en fuera de juego. Ante el Badajoz, en la segunda jornada, fue de nuevo Josete quien se topó con el larguero en la derrota por 1-2. Tras el empate a cero ante el Don Benito, el Xerez ya sumaba cinco largueros en los tres primeros partidos sin haber ganado ninguno.",
-      "En la séptima jornada, ante el Ciudad de Lucena, Chacartegui y Chuma volvieron a dar en el larguero en un partido que el Xerez perdió por 0-1.",
-      "<strong>También en las victorias</strong>",
-      "La madera no ha desaparecido con la buena racha. En la última jornada, en el campo del Atlético Central, Julito estrelló un balón en el larguero tras tocar en un defensa y Manu Galán dio en el palo con un saque de esquina, en un partido que el Xerez ganó por 0-2.",
-      "Con cinco victorias consecutivas, el Xerez es segundo con 21 puntos, a tres del líder, el Recreativo de Huelva. Con algo más de fortuna en esos remates, la distancia con la cabeza podría ser menor."
-    ]
-  },
   "art149": {
     "fecha": "2026-11-23",
     "categoria": "noticia",
@@ -1515,10 +1499,6 @@
       "<figure class=\"cc-fig\"><img src=\"fotos/publicadas/sevilla-atletico-xerez-j15-julito-romero.jpg\" alt=\"Julito, del Xerez CD, salta por encima de Rafa Romero, portero del Sevilla Atlético\" loading=\"lazy\"><figcaption><b>Por encima de Romero.</b> Julito salta sobre el portero sevillista en una de las llegadas del Xerez. <i>Foto: Diario Xerecista</i></figcaption></figure>",
       "La segunda parte empezó igual. A los 20 segundos, Zelu cabeceó junto al palo un centro de Chacartegui. Después, el Xerez empezó a llegar tarde a la presión y el filial movió mejor el balón. Segovia buscó soluciones con Rubén Mesa y Jaime López, que entraron por Zelu e Isma, y Julito pasó a la banda derecha. Romero tuvo que intervenir ante Julito y ante Jaime López.",
       "La ocasión más clara llegó en la recta final. Rubén Mesa se quedó solo ante Romero, el portero le ganó el duelo y el rechace le cayó a Zequi, que con la portería vacía la mandó fuera. Óscar Lorenzo y Jaime Fernández también entraron, pero el gol no llegó. En la última, el Sevilla Atlético pudo llevarse el partido con un disparo lejano que Pantoja sacó con otra gran parada.",
-      "<strong>Lo que dijo Segovia</strong>",
-      "<figure class=\"cc-fig\"><img src=\"fotos/publicadas/sevilla-atletico-xerez-j15-abel-rueda-prensa.jpg\" alt=\"Abel Segovia, entrenador del Xerez CD, en la sala de prensa del Estadio Jesús Navas\" loading=\"lazy\"><figcaption><b>Sin acierto.</b> Abel Segovia, en la rueda de prensa tras el partido. <i>Foto: Diario Xerecista</i></figcaption></figure>",
-      "«Se nos han escapado vivos», resumió Abel Segovia tras el partido. El técnico lamentó la falta de acierto: a su juicio, el Xerez tuvo tres o cuatro ocasiones claras para ganar. También reconoció un error de planteamiento. El equipo, dijo, debió buscar más situaciones de dos contra uno y de tres contra dos en lugar de colgar tantos balones al área.",
-      "Como nota positiva, destacó una nueva portería a cero. A diferencia de Las Palmas, esta vez no dio el punto por bueno. «Ahora estamos jodidos», admitió, porque el partido se podía haber ganado. «Hay que seguir trabajando, hay que seguir insistiendo hasta que nos entre». El Xerez recibe el domingo al Mijas en el último partido antes del parón navideño.",
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\" style=\"color:#b3262e\">▼</span><span class=\"cc-pos\">4.º</span><p><b>Cinco equipos empatados a 26 puntos.</b> El Xerez cae al cuarto puesto pero sigue en play off. Está a seis del líder, el Recreativo de Huelva, que empató ante el Tenerife B, y a uno del Estepona, nuevo segundo. Betis B, Linares, Ciudad de Lucena y Badajoz también suman 26, y el Don Benito, 25.<small>Clasificación de la jornada 15 (el Betis B tiene pendiente el aplazado ante el Tenerife B)</small></p></div>"
     ],
     "score": "0-0",
@@ -1530,5 +1510,22 @@
     "estadio": "Estadio Jesús Navas",
     "jornadaLabel": "Jornada 15 · Grupo IV",
     "formato": "clasico"
+  },
+  "art169": {
+    "fecha": "2026-12-13",
+    "categoria": "noticia",
+    "eyebrow": "Segunda RFEF · Jornada 15",
+    "title": "Abel Segovia, descontento con el resultado: «Se nos han escapado vivos»",
+    "lead": "El entrenador del Xerez CD lamentó el 0-0 ante el Sevilla Atlético. A su juicio, el equipo tuvo ocasiones de sobra para ganar y le faltó acierto. Esta vez no dio el punto por bueno.",
+    "body": [
+      "Abel Segovia no ocultó su enfado tras el empate sin goles en el Estadio Jesús Navas. «Se nos han escapado vivos», resumió en la rueda de prensa. El técnico cree que su equipo entró bien al partido, dominó con balón y llegó con frecuencia al área. Pero no tuvo el acierto necesario para llevarse los tres puntos.",
+      "<strong>Un error de planteamiento</strong>",
+      "Segovia reconoció que el plan no se ejecutó como estaba previsto. Durante la semana habían trabajado en buscar los espacios. En la primera parte, sin embargo, el Xerez llegó más por posición que al espacio, y solo cuando lo encontró generó peligro. También admitió que el equipo debió buscar más situaciones de dos contra uno y de tres contra dos en lugar de colgar tantos balones al área, porque al rival le costaba defender en movimiento.",
+      "<strong>Distinto a Las Palmas</strong>",
+      "Hace una semana, el técnico dio por bueno el punto de Gran Canaria, porque el rival había hecho méritos e incluso pudo ganar. Esta vez no: el Xerez tuvo tres o cuatro ocasiones claras. «Ahora estamos jodidos», admitió. Preguntado por Rubén Mesa, que tuvo una de las más claras, pidió seguir insistiendo: lo importante, dijo, es generar ocasiones.",
+      "<strong>Lo positivo</strong>",
+      "Segovia destacó otra portería a cero, la octava de la temporada en liga, y pidió pasar página: «Mañana es lunes y hay que trabajar». El Xerez recibe el domingo 20 de diciembre (17:00) al Mijas Las Lagunas en Chapín, en el último partido antes del parón navideño."
+    ],
+    "noPrincipal": true
   }
 }

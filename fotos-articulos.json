@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art148": {
-    "foto": "fotos/publicadas/Noticia_moi.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art149": {
     "foto": "fotos/publicadas/atletico-central-xerez-j12-disputa.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -232,6 +228,10 @@
   },
   "art168": {
     "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-ruben-mesa.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art169": {
+    "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-abel-rueda-prensa.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   }
 }

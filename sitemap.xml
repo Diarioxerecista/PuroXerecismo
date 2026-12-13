@@ -658,24 +658,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/la-foto-del-partido/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-have-hit-the-woodwork-ten-times-in-the-first-twelve-league-matchdays/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-have-hit-the-woodwork-ten-times-in-the-first-twelve-league-matchdays/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-have-hit-the-woodwork-ten-times-in-the-first-twelve-league-matchdays/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-suma-diez-palos-en-las-doce-primeras-jornadas-de-liga/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-linares-llega-a-chapin-tras-ocho-jornadas-sin-perder/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1034,5 +1016,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/cronicas/2026-12/el-xerez-se-deja-dos-puntos-en-sevilla-y-no-aprovecha-el-empate-del-recre/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/cronicas/2026-12/xerez-drop-two-points-in-seville-and-fail-to-take-advantage-of-recres-draw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/cronicas/2026-12/el-xerez-se-deja-dos-puntos-en-sevilla-y-no-aprovecha-el-empate-del-recre/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/abel-segovia-unhappy-with-the-result-it-slipped-through-our-fingers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/abel-segovia-unhappy-with-the-result-it-slipped-through-our-fingers/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/abel-segovia-unhappy-with-the-result-it-slipped-through-our-fingers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/"/>
   </url>
 </urlset>
