@@ -1115,24 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art149": {
-    "fecha": "2026-11-23",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Matchday 13",
-    "title": "Linares arrive at Chapín unbeaten in eight matchdays",
-    "lead": "Xerez CD, second after five straight wins, host Linares Deportivo on Sunday 29 November at 18:00. The visitors are sixth, one point behind, and one of the most in-form sides in the group.",
-    "body": [
-      "Xerez CD and Linares Deportivo meet in the matchday 13 headline game in Group IV of Segunda RFEF, on Sunday 29 November at 18:00 at Chapín. It brings together two of the most in-form teams in the group: Xerez have won five in a row and Linares are eight matchdays unbeaten.",
-      "<strong>Opponents unbeaten since September</strong>",
-      "The Jaén side have not lost since matchday 4, when they were beaten 4-0 away to Betis B. Since then they have collected four wins and four draws. Last weekend they beat Atlético Sanluqueño 3-0. They are sixth on 20 points, one fewer than Xerez, with 18 goals scored and 14 conceded.",
-      "Away from home, Linares are one of the best travellers in the group. They have taken 11 of their 20 points on the road, with three wins, two draws and one defeat. Among those wins is the one they earned at the Ciudad de Alcalá against Atlético Central, the ground where Xerez won last Sunday. As Abel Segovia pointed out after the match, only Linares and Xerez have won there.",
-      "<strong>Xerez want to make Chapín a fortress</strong>",
-      "Xerez are second on 21 points, three behind Recreativo de Huelva. Like their opponents, they have taken more points away (11) than at home (10). At Chapín they have three wins, one draw and two defeats, with six goals scored and four conceded. They won their last two home games, against Marbella (1-0) and Antoniano (2-0).",
-      "<strong>Moi returns</strong>",
-      "Abel Segovia has Moi back after he served his one-match ban for the two yellow cards against Antoniano. It is still too early to know how the injured players, Chuma and Fali, are progressing.",
-      "A win would put Xerez four points clear of Linares and keep them in the race for first place."
-    ]
-  },
   "art150": {
     "fecha": "2026-11-24",
     "categoria": "noticia",
@@ -1527,5 +1509,19 @@
       "Segovia highlighted another clean sheet, the eighth of the league season, and asked his side to turn the page: “Tomorrow is Monday and we have to work.” Xerez host Mijas Las Lagunas at Chapín on Sunday 20 December (17:00), in the last game before the Christmas break."
     ],
     "noPrincipal": true
+  },
+  "art170": {
+    "fecha": "2026-12-16",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Winter transfer window",
+    "title": "Xerez have Raúl López's renewal agreed and are working on signing a striker in January",
+    "lead": "The club have agreed to keep the midfielder from Jerez, pending an official announcement, Diario Xerecista has learned. They are also looking for a striker in the winter transfer window.",
+    "body": [
+      "Xerez CD have Raúl López's renewal agreed, Diario Xerecista has learned. The club have yet to make it official and the details of the contract have not emerged. The player himself acknowledged after the game in Seville that he was in talks and wanted to stay.",
+      "The under-23 midfielder from Jerez arrived last summer from Cádiz Mirandilla. He has played in all fifteen league matchdays, fourteen of them as a starter. The only time he began on the bench was against Recreativo de Huelva, on matchday 4, and he came on during the game.",
+      "<strong>A striker for January</strong>",
+      "The club are also working to strengthen the attack. Diario Xerecista has learned that they want to bring in a striker in January, although nothing is firm yet: a player has to leave the squad first. Chuma is out with a myofascial tear in the biceps femoris and is expected to miss between four and six weeks. Without him, Julito has played up front, and Rubén Mesa is the other centre-forward in the squad with the most prominent role.",
+      "The team paid for their lack of goals on Sunday in Seville, where they drew 0-0 despite their chances. Xerez are fourth on 26 points and finish the year on Sunday 20 December against Mijas Las Lagunas, at Chapín (17:00)."
+    ]
   }
 }

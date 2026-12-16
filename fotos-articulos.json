@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art149": {
-    "foto": "fotos/publicadas/atletico-central-xerez-j12-disputa.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art150": {
     "foto": "fotos/publicadas/xerez-rotena-fali-ninos.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
@@ -232,6 +228,10 @@
   },
   "art169": {
     "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-abel-rueda-prensa.jpg",
+    "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art170": {
+    "foto": "fotos/publicadas/xerez-raul-lopez-conduce-chapin.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   }
 }
