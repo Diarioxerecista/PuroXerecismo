@@ -1,6 +1,18 @@
 {
   "fotos": [
     {
+      "jornada": 16,
+      "fecha": "2026-12-20",
+      "partido": "Xerez CD 2-1 Mijas",
+      "foto": "fotos/publicadas/xerez-mijas-las-lagunas-j16-pina.jpg",
+      "objectPosition": "center 60%",
+      "titulo": "Todos a una",
+      "pie": "Jugadores y cuerpo técnico del Xerez se lanzan a la piña en Chapín tras el gol de Julito en el 93, el último de 2026.",
+      "titulo_en": "All as one",
+      "pie_en": "Xerez players and staff dive into the pile-up at Chapín after Julito's 93rd-minute goal, the last of 2026.",
+      "cronica": "art171"
+    },
+    {
       "jornada": 13,
       "fecha": "2026-11-29",
       "partido": "Xerez CD 1-0 Linares",
