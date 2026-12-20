@@ -1,151 +1,151 @@
 {
-  "actualizado": "2026-12-13",
-  "jornada": 15,
+  "actualizado": "2026-12-20",
+  "jornada": 16,
   "fuente": "futbolme",
   "equipos": [
     {
       "nombre": "Recreativo de Huelva",
       "escudo": "fotos/escudos/recreativo.png",
-      "pj": 15,
-      "pts": 32,
-      "gf": 33,
-      "gc": 11
-    },
-    {
-      "nombre": "Estepona",
-      "escudo": "fotos/escudos/estepona.png",
-      "pj": 15,
-      "pts": 27,
-      "gf": 30,
-      "gc": 21
+      "pj": 16,
+      "pts": 35,
+      "gf": 35,
+      "gc": 12
     },
     {
       "nombre": "Betis B",
       "escudo": "fotos/escudos/betis-deportivo.png",
-      "pj": 14,
-      "pts": 26,
-      "gf": 21,
+      "pj": 15,
+      "pts": 29,
+      "gf": 24,
       "gc": 10
     },
     {
       "nombre": "Xerez CD",
       "escudo": "fotos/escudos/escudo-xerez-cd-hd.png",
-      "pj": 15,
-      "pts": 26,
-      "gf": 18,
-      "gc": 8
-    },
-    {
-      "nombre": "Linares Deportivo",
-      "escudo": "fotos/escudos/linares.png",
-      "pj": 15,
-      "pts": 26,
-      "gf": 23,
-      "gc": 17
-    },
-    {
-      "nombre": "Ciudad de Lucena",
-      "escudo": "fotos/escudos/ciudad-lucena.png",
-      "pj": 15,
-      "pts": 26,
-      "gf": 25,
-      "gc": 20
+      "pj": 16,
+      "pts": 29,
+      "gf": 20,
+      "gc": 9
     },
     {
       "nombre": "Badajoz",
       "escudo": "fotos/escudos/badajoz.png",
-      "pj": 15,
-      "pts": 26,
-      "gf": 20,
-      "gc": 22
-    },
-    {
-      "nombre": "Don Benito",
-      "escudo": "fotos/escudos/don-benito.png",
-      "pj": 15,
-      "pts": 25,
-      "gf": 22,
-      "gc": 19
-    },
-    {
-      "nombre": "Marbella",
-      "escudo": "fotos/escudos/marbella.png",
-      "pj": 15,
-      "pts": 18,
-      "gf": 14,
-      "gc": 14
-    },
-    {
-      "nombre": "Sevilla Atlético",
-      "escudo": "fotos/escudos/sevilla-atletico.png",
-      "pj": 15,
-      "pts": 18,
+      "pj": 16,
+      "pts": 29,
       "gf": 22,
       "gc": 23
     },
     {
+      "nombre": "Estepona",
+      "escudo": "fotos/escudos/estepona.png",
+      "pj": 16,
+      "pts": 27,
+      "gf": 31,
+      "gc": 23
+    },
+    {
+      "nombre": "Linares Deportivo",
+      "escudo": "fotos/escudos/linares.png",
+      "pj": 16,
+      "pts": 27,
+      "gf": 24,
+      "gc": 18
+    },
+    {
+      "nombre": "Ciudad de Lucena",
+      "escudo": "fotos/escudos/ciudad-lucena.png",
+      "pj": 16,
+      "pts": 26,
+      "gf": 25,
+      "gc": 21
+    },
+    {
+      "nombre": "Don Benito",
+      "escudo": "fotos/escudos/don-benito.png",
+      "pj": 16,
+      "pts": 25,
+      "gf": 23,
+      "gc": 21
+    },
+    {
       "nombre": "Tenerife B",
       "escudo": "fotos/escudos/tenerife-b.png",
-      "pj": 14,
-      "pts": 18,
-      "gf": 18,
+      "pj": 15,
+      "pts": 21,
+      "gf": 19,
       "gc": 20
     },
     {
       "nombre": "Atlético Central",
       "escudo": "fotos/escudos/atletico-central.png",
-      "pj": 15,
-      "pts": 18,
-      "gf": 19,
-      "gc": 27
-    },
-    {
-      "nombre": "Mijas Las Lagunas",
-      "escudo": "fotos/escudos/las-lagunas.png",
-      "pj": 15,
-      "pts": 15,
-      "gf": 27,
-      "gc": 30
-    },
-    {
-      "nombre": "Salerm Puente Genil",
-      "escudo": "fotos/escudos/puente-genil.png",
-      "pj": 15,
-      "pts": 15,
-      "gf": 16,
-      "gc": 20
-    },
-    {
-      "nombre": "Antoniano",
-      "escudo": "fotos/escudos/antoniano.png",
-      "pj": 15,
-      "pts": 15,
-      "gf": 18,
-      "gc": 26
-    },
-    {
-      "nombre": "Atlético Sanluqueño",
-      "escudo": "fotos/escudos/sanluqueno.png",
-      "pj": 15,
-      "pts": 14,
+      "pj": 16,
+      "pts": 21,
       "gf": 20,
       "gc": 27
     },
     {
+      "nombre": "Marbella",
+      "escudo": "fotos/escudos/marbella.png",
+      "pj": 16,
+      "pts": 19,
+      "gf": 15,
+      "gc": 15
+    },
+    {
+      "nombre": "Salerm Puente Genil",
+      "escudo": "fotos/escudos/puente-genil.png",
+      "pj": 16,
+      "pts": 18,
+      "gf": 17,
+      "gc": 20
+    },
+    {
+      "nombre": "Sevilla Atlético",
+      "escudo": "fotos/escudos/sevilla-atletico.png",
+      "pj": 16,
+      "pts": 18,
+      "gf": 22,
+      "gc": 26
+    },
+    {
+      "nombre": "Mijas Las Lagunas",
+      "escudo": "fotos/escudos/las-lagunas.png",
+      "pj": 16,
+      "pts": 15,
+      "gf": 28,
+      "gc": 32
+    },
+    {
       "nombre": "Las Palmas Atlético",
       "escudo": "fotos/escudos/las-palmas-atletico.png",
-      "pj": 15,
-      "pts": 12,
-      "gf": 15,
+      "pj": 16,
+      "pts": 15,
+      "gf": 18,
       "gc": 27
+    },
+    {
+      "nombre": "Antoniano",
+      "escudo": "fotos/escudos/antoniano.png",
+      "pj": 16,
+      "pts": 15,
+      "gf": 18,
+      "gc": 27
+    },
+    {
+      "nombre": "Atlético Sanluqueño",
+      "escudo": "fotos/escudos/sanluqueno.png",
+      "pj": 16,
+      "pts": 14,
+      "gf": 20,
+      "gc": 28
     },
     {
       "nombre": "Tamaraceite",
       "escudo": "fotos/escudos/tamaraceite.png",
-      "pj": 15,
+      "pj": 16,
       "pts": 9,
       "gf": 12,
-      "gc": 31
+      "gc": 34
     }
   ],
   "pendientes": [
