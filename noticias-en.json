@@ -1115,25 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art150": {
-    "fecha": "2026-11-24",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Injuries",
-    "title": "Fali tears the meniscus horn in his right knee and will be out for eight to twelve weeks",
-    "lead": "The Xerez CD centre-back will undergo surgery in the coming days and could miss between six and ten league matches, in the middle of the team's run of five straight wins.",
-    "body": [
-      "Fali has torn the horn of the meniscus in his right knee. The Xerez CD centre-back will undergo surgery in the coming days and will be out for between eight and twelve weeks.",
-      "The 33-year-old defender from Valencia was injured in the final training session before the match against Atlético Central and was left out of the squad. After the game, Abel Segovia explained that the player \"felt something\" and that the coaching staff did not want to take any risks with him.",
-      "<strong>Complex tear of the lateral meniscus</strong>",
-      "The club's medical report, published on Tuesday 24 November, states that Fali has suffered a complex tear of the posterior horn of the lateral meniscus, affecting both surfaces of the meniscus. Xerez's medical staff will determine the treatment.",
-      "<strong>What the operation will involve</strong>",
-      "In injuries of this kind, the decision is made by cross-checking the MRI scan against the goals for the season. At 33, the meniscus already shows some accumulated wear, but football places maximum demands on turning, impact and acceleration. The usual approach is arthroscopy, either to remove only the damaged part of the meniscus (partial meniscectomy) or to stitch it (suture), with the aim of preserving the knee as much as possible and extending the player's career without compromising his performance.",
-      "<strong>Out until mid-January or February</strong>",
-      "Based on that timescale, Fali could return between mid-January and mid-February. In the best-case scenario he would miss the six matches up to matchday 18, at home to Estepona at Chapín. In the worst case, his absence would last until matchday 22, away to Don Benito.",
-      "It is a significant setback for Segovia, who has relied on Fali as one of his regulars at the heart of the defence. The coach has other options in that area: as he said himself on Sunday, the team have \"four or five centre-backs\". Xerez host Linares Deportivo on Sunday at 18:00, with Fali definitely out and Chuma still being assessed."
-    ],
-    "v": 2
-  },
   "art151": {
     "fecha": "2026-11-24",
     "categoria": "noticia",
@@ -1569,5 +1550,25 @@
     "estadio": "Estadio Municipal de Chapín",
     "jornadaLabel": "Matchday 16 · Group IV",
     "formato": "clasico"
+  },
+  "art172": {
+    "fecha": "2026-12-20",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Winter transfer window",
+    "title": "Abel Segovia puts a number on the transfer window: “We need three players”",
+    "lead": "The Xerez coach warns that he will not approve signings who do not improve the squad and confirms that some players already know they are leaving. Martín Calderón, who is training with the team, is the only name he has put on the table.",
+    "body": [
+      "Abel Segovia did not wait for the holidays to talk about the transfer window. After the <a href=\"/en/noticias/cronicas/2026-12/julito-scores-in-the-93rd-minute-to-see-justice-done/\">2-1 win over Mijas Las Lagunas</a>, the Xerez CD coach put a number on the January reinforcements: “We need three players and we are very clear about where we are going to sign those three players”.",
+      "He also set a condition. He does not want to sign “by halves” or bring in players who do not raise the level of the squad. If they do not improve it, he said, “I am not going to give the OK”. Each arrival will also depend on a departure. Segovia acknowledged that there are players who already know they will be leaving, but gave no names out of respect for the dressing room and referred the question to the sporting director.",
+      "<strong>The Zelu clue</strong>",
+      "The coach did not say which positions he wants to strengthen, but one of his answers offers a clue. He was asked about Zelu switching wings, as he did up to twice against Mijas. He explained that he has two great players who perform on the left, Zelu and Zequi, and that he does not think it fair for Zequi always to play there. That is why he alternates them.",
+      "If both perform better on the same side, one of them is always playing where it suits him least. This newspaper’s reading is that Xerez are looking for a wide player as well as the <a href=\"/en/noticias/articulos/2026-12/xerez-have-raul-lopezs-renewal-agreed-and-are-working-on-signing-a-striker-in-january/\">striker they are already working on</a>.",
+      "<strong>Martín Calderón, the name in the frame</strong>",
+      "The only player he spoke about openly was Martín Calderón. The midfielder from Jerez, 27, who came through at Real Madrid and has also played for Cádiz, is training with Xerez. He is someone “I would love to sign”, said Segovia, who praised his career and said he is getting better all the time.",
+      "<strong>From two points to 29</strong>",
+      "The coach preferred not to assess his own work and left the verdict to the press: “I arrived with two points on matchday four and now we have 29”. The numbers speak for him. Since his debut against Tenerife B, Xerez have taken 27 of the 36 points available, with eight wins, three draws and one defeat. They have gone from the relegation places to third.",
+      "That position, Segovia believes, also helps to persuade new signings. Now he wants to switch off with his family, although he admitted he will spend the holidays talking to Gallo, from the club’s technical staff. Xerez return on 10 January away to Puente Genil, with the transfer window already open."
+    ],
+    "noPrincipal": true
   }
 }
