@@ -1115,19 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art151": {
-    "fecha": "2026-11-24",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Jornada 15",
-    "title": "El Sevilla Atlético – Xerez CD se jugará el domingo 13 de diciembre a las 11:30",
-    "lead": "Ya hay horario para la visita del Xerez CD al filial sevillista, correspondiente a la decimoquinta jornada de liga en el Grupo IV de Segunda RFEF. El partido se disputará en horario matinal, el domingo 13 de diciembre a las 11:30, en el estadio Jesús Navas.",
-    "body": [
-      "El encuentro cerrará un tramo exigente para el equipo xerecista. Antes recibirá en Chapín al Linares Deportivo, este domingo 29 de noviembre a las 18:00, y viajará después a Gran Canaria para medirse a Las Palmas Atlético el 6 de diciembre.",
-      "<strong>Dos realidades en la tabla</strong>",
-      "El Xerez llegará a esa cita desde la zona alta: ahora es segundo, con 21 puntos en 12 partidos. El Sevilla Atlético es decimotercero, en puesto de play out, con 14 puntos, después de perder 1-2 ante el Recreativo de Huelva en el partido aplazado de la jornada 11.",
-      "El choque de la segunda vuelta entre ambos equipos está programado en Chapín para el 7 de marzo de 2027."
-    ]
-  },
   "art152": {
     "fecha": "2026-11-25",
     "categoria": "noticia",
@@ -1570,5 +1557,22 @@
       "Esa posición, cree Segovia, también ayuda a convencer a los fichajes. Ahora quiere desconectar con su familia, aunque admitió que pasará las vacaciones hablando con Gallo, de la secretaría técnica. El Xerez vuelve el 10 de enero en el campo del Puente Genil, con el mercado ya abierto."
     ],
     "noPrincipal": true
+  },
+  "art173": {
+    "fecha": "2026-12-21",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Mercado de invierno",
+    "title": "El Celta insiste en Mario Peregrina pese a su renovación con el Xerez",
+    "lead": "El filial celeste quiere incorporar en enero al centrocampista de Riotinto, según fuentes cercanas al jugador consultadas por Diario Xerecista. El Xerez, que lo renovó hace un mes hasta 2028, quiere que siga al menos hasta final de temporada.",
+    "body": [
+      "El Celta no ha dejado de mirar a Mario Peregrina. Según ha podido saber Diario Xerecista por fuentes cercanas al futbolista, el club vigués quiere incorporarlo a su filial en el mercado de invierno, pese a que el jugador amplió su contrato con el Xerez CD hace menos de un mes. La postura del Xerez es otra: quiere que Peregrina siga en Chapín, como mínimo, hasta final de temporada.",
+      "<strong>Una renovación para blindarlo</strong>",
+      "El Xerez anunció el 23 de noviembre la renovación de Peregrina hasta junio de 2028. La operación tenía un objetivo claro: su rendimiento había llamado la atención de clubes de categoría superior, según publicó entonces la prensa local, y el club quiso asegurarse su continuidad. <a href=\"https://www.andaluciainformacion.es/jerez/jerez-deportes/el-xerez-cd/202611231700423546095.html\" target=\"_blank\" rel=\"noopener\">Andalucía Información</a> informó de que el nuevo contrato incluye una cláusula más alta. El Xerez no la ha hecho pública.",
+      "Con contrato en vigor, cualquier salida en enero pasaría por una negociación con el Xerez o por el pago de esa cláusula.",
+      "<strong>Gol nada más salir</strong>",
+      "Peregrina, nacido en Minas de Riotinto en 2004 y llegado en verano desde el Córdoba B, es una de las piezas que más ha crecido con Abel Segovia. El domingo empezó en el banquillo ante el Mijas Las Lagunas y respondió como suele: un minuto después de entrar marcó el 1-0 del <a href=\"/noticias/cronicas/2026-12/julito-marca-en-el-93-para-hacer-justicia/\">triunfo en el descuento</a>. Es su segundo gol en liga, tras el que le hizo al Antoniano en la jornada 11.",
+      "<strong>Un mercado de entradas y salidas</strong>",
+      "El interés del Celta llega en plena planificación del mercado de invierno. Segovia <a href=\"/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/\">ha pedido tres fichajes</a> y ha avisado de que algunos jugadores ya saben que van a salir. Peregrina, por contrato y por rendimiento, no está en ese grupo. Perderlo a mitad de temporada obligaría al Xerez a buscar un cuarto refuerzo, esta vez en el centro del campo."
+    ]
   }
 }

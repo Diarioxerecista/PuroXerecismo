@@ -1115,19 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art151": {
-    "fecha": "2026-11-24",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Matchday 15",
-    "title": "Sevilla Atlético v Xerez CD to be played on Sunday 13 December at 11:30",
-    "lead": "The kick-off time has been set for Xerez CD's visit to Sevilla's reserve side, on matchday 15 of Group IV of Segunda RFEF. The match will be played in the morning, on Sunday 13 December at 11:30, at the Jesús Navas stadium.",
-    "body": [
-      "The match will close a demanding run for Xerez. Before it, they host Linares Deportivo at Chapín this Sunday, 29 November, at 18:00, and then travel to Gran Canaria to face Las Palmas Atlético on 6 December.",
-      "<strong>Two different situations in the table</strong>",
-      "Xerez will go into that game from the top of the table: they are currently second, with 21 points from 12 matches. Sevilla Atlético are thirteenth, in the play-out position, with 14 points, after losing 1-2 to Recreativo de Huelva in the postponed matchday 11 fixture.",
-      "The return fixture between the two sides is scheduled at Chapín for 7 March 2027."
-    ]
-  },
   "art152": {
     "fecha": "2026-11-25",
     "categoria": "noticia",
@@ -1570,5 +1557,22 @@
       "That position, Segovia believes, also helps to persuade new signings. Now he wants to switch off with his family, although he admitted he will spend the holidays talking to Gallo, from the club’s technical staff. Xerez return on 10 January away to Puente Genil, with the transfer window already open."
     ],
     "noPrincipal": true
+  },
+  "art173": {
+    "fecha": "2026-12-21",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Winter transfer window",
+    "title": "Celta keep pushing for Mario Peregrina despite his renewal with Xerez",
+    "lead": "Celta’s reserve side want to sign the midfielder from Riotinto in January, according to sources close to the player consulted by Diario Xerecista. Xerez, who renewed his contract a month ago until 2028, want him to stay at least until the end of the season.",
+    "body": [
+      "Celta have not stopped looking at Mario Peregrina. According to sources close to the player, Diario Xerecista has learned that the Vigo club want to bring him to their reserve side in the winter transfer window, even though he extended his contract with Xerez CD less than a month ago. Xerez see it differently: they want Peregrina to stay at Chapín at least until the end of the season.",
+      "<strong>A renewal to protect him</strong>",
+      "Xerez announced on 23 November that Peregrina had renewed until June 2028. The move had a clear aim: his performances had caught the eye of clubs in higher divisions, as the local press reported at the time, and the club wanted to secure his future. <a href=\"https://www.andaluciainformacion.es/jerez/jerez-deportes/el-xerez-cd/202611231700423546095.html\" target=\"_blank\" rel=\"noopener\">Andalucía Información</a> reported that the new contract includes a higher release clause. Xerez have not made it public.",
+      "With his contract in force, any departure in January would require a negotiation with Xerez or payment of that clause.",
+      "<strong>A goal straight off the bench</strong>",
+      "Peregrina, born in Minas de Riotinto in 2004 and signed in the summer from Córdoba B, is one of the players who has grown most under Abel Segovia. On Sunday he started on the bench against Mijas Las Lagunas and responded as he usually does: a minute after coming on he scored the 1-0 in the <a href=\"/en/noticias/cronicas/2026-12/julito-scores-in-the-93rd-minute-to-see-justice-done/\">stoppage-time win</a>. It is his second league goal, after the one he scored against Antoniano on matchday 11.",
+      "<strong>A window of arrivals and departures</strong>",
+      "Celta’s interest comes as the winter transfer window is being planned. Segovia <a href=\"/en/noticias/articulos/2026-12/abel-segovia-puts-a-number-on-the-transfer-window-we-need-three-players/\">has asked for three signings</a> and has warned that some players already know they will be leaving. Peregrina, by contract and by performance, is not in that group. Losing him mid-season would force Xerez to look for a fourth reinforcement, this time in midfield."
+    ]
   }
 }

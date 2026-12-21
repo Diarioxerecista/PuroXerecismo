@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art151": {
-    "foto": "fotos/publicadas/atletico-central-xerez-j12-grada-xerecista.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art152": {
     "foto": "fotos/publicadas/fali-abrazo-companero-archivo.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
@@ -236,5 +232,10 @@
   "art172": {
     "foto": "fotos/publicadas/xerez-mijas-las-lagunas-j16-abel-segovia-rueda-prensa.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
+  },
+  "art173": {
+    "foto": "fotos/publicadas/sanluqueno-xerez-j10-peregrina.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "22% 30%"
   }
 }
