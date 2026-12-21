@@ -143,11 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art152": {
-    "foto": "fotos/publicadas/fali-abrazo-companero-archivo.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 25%"
-  },
   "art153": {
     "foto": "fotos/publicadas/xerez-antoniano-j11-isma-conduce.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -237,5 +232,10 @@
     "foto": "fotos/publicadas/sanluqueno-xerez-j10-peregrina.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "22% 30%"
+  },
+  "art174": {
+    "foto": "fotos/publicadas/xerez-badajoz-j2-gol-isuskiza.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 45%"
   }
 }

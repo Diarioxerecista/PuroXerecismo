@@ -1115,22 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art152": {
-    "fecha": "2026-11-25",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Injuries",
-    "title": "Fali will undergo surgery: he will have an arthroscopy",
-    "lead": "Xerez CD's medical report confirms that the centre-back has suffered a complex tear of the posterior horn of the lateral meniscus, affecting both surfaces of the meniscus. The 33-year-old will undergo surgery and will be out for between eight and twelve weeks.",
-    "body": [
-      "The club has detailed the extent of the injury Fali suffered on Saturday in the final training session before the match against Atlético Central, which forced him to leave the pitch. Initial medical tests have confirmed a complex tear of the posterior horn of the lateral meniscus. Xerez's medical staff will determine the type of operation.",
-      "<strong>Arthroscopy: stitch or trim</strong>",
-      "In injuries of this kind, the decision is made by cross-checking the MRI scan against the goals for the season. The usual approach is arthroscopy, with two options: stitching the meniscus (suture) or removing only the damaged part (partial meniscectomy). The aim is to preserve the knee as much as possible and extend the player's career without compromising his performance.",
-      "The choice is no small matter. A suture preserves the meniscus, which on the lateral side is key to the stability of the knee, but it requires a longer recovery and heals less well when the tissue is already worn, something common after the age of 30. For that reason, partial meniscectomy, which allows a quicker return, is a frequent choice for footballers of Fali's age. Non-surgical treatment is only considered when the tear is stable, small and causes no symptoms on the pitch.",
-      "<strong>Out until January or February</strong>",
-      "With an absence of between eight and twelve weeks, Fali could return between mid-January and mid-February. He would miss at least the six matches up to matchday 18, at home to Estepona at Chapín, and at most up to matchday 22, away to Don Benito. Xerez host Linares Deportivo this Sunday at 18:00 without the centre-back from Valencia."
-    ],
-    "v": 2
-  },
   "art153": {
     "fecha": "2026-11-26",
     "categoria": "noticia",
@@ -1573,6 +1557,23 @@
       "Peregrina, born in Minas de Riotinto in 2004 and signed in the summer from Córdoba B, is one of the players who has grown most under Abel Segovia. On Sunday he started on the bench against Mijas Las Lagunas and responded as he usually does: a minute after coming on he scored the 1-0 in the <a href=\"/en/noticias/cronicas/2026-12/julito-scores-in-the-93rd-minute-to-see-justice-done/\">stoppage-time win</a>. It is his second league goal, after the one he scored against Antoniano on matchday 11.",
       "<strong>A window of arrivals and departures</strong>",
       "Celta’s interest comes as the winter transfer window is being planned. Segovia <a href=\"/en/noticias/articulos/2026-12/abel-segovia-puts-a-number-on-the-transfer-window-we-need-three-players/\">has asked for three signings</a> and has warned that some players already know they will be leaving. Peregrina, by contract and by performance, is not in that group. Losing him mid-season would force Xerez to look for a fourth reinforcement, this time in midfield."
+    ]
+  },
+  "art174": {
+    "fecha": "2026-12-21",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Winter transfer window",
+    "title": "Isuskiza, Óscar Lorenzo and Rubén Mesa, the most likely departures from Xerez",
+    "lead": "The club are working on the exit of three players who arrived in the summer, Diario Xerecista has learned. Isuskiza could return to Conquense and, in Rubén Mesa’s case, personal reasons could be a factor. Their departures would make room for the three signings Abel Segovia wants.",
+    "body": [
+      "Xerez CD already have names for their outgoings. Diario Xerecista has learned that Bittor Isuskiza, Óscar Lorenzo and Rubén Mesa are the three most likely departures in the winter transfer window. In Isuskiza’s case, one possibility is a return to Conquense, the club he joined from in the summer. One of the squad’s under-23 players could also leave.",
+      "The three departures fit with what <a href=\"/en/noticias/articulos/2026-12/abel-segovia-puts-a-number-on-the-transfer-window-we-need-three-players/\">Abel Segovia said after the win over Mijas</a>: he wants three signings, each arrival will depend on a departure, and there are players who already know they will be leaving.",
+      "<strong>Starters under Molist, substitutes under Segovia</strong>",
+      "Isuskiza and Óscar Lorenzo have followed a similar path. They were starters in the opening matchdays under Xavi Molist and have lost their places since Segovia arrived. Isuskiza started all four of Molist’s matchdays and has only come off the bench since. Óscar Lorenzo, a right winger, has not started since matchday 3 and has only played the closing minutes of games.",
+      "In Rubén Mesa’s case, the departure could be down to personal reasons, according to the same sources. The 34-year-old striker, who arrived from Minera, has started seven matchdays and has yet to score in the league.",
+      "<strong>Room for a striker</strong>",
+      "Mesa’s departure would also have a direct consequence. Diario Xerecista has already reported that Xerez <a href=\"/en/noticias/articulos/2026-12/xerez-have-raul-lopezs-renewal-agreed-and-are-working-on-signing-a-striker-in-january/\">are looking for a striker for January</a> and that the deal depended on a departure. With Mesa gone, the club would have that space, and the need for goals would be even more pressing: Chuma, injured, will not return until January, and the team depend on Julito, converted into a centre-forward.",
+      "Óscar Lorenzo’s departure would also free up the right flank, the one Segovia pointed to as a problem when he explained that his two wingers in the best form, Zelu and Zequi, both perform on the left."
     ]
   }
 }

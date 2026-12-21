@@ -1115,22 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art152": {
-    "fecha": "2026-11-25",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Enfermería",
-    "title": "Fali pasará por el quirófano: se le realizará una artroscopia",
-    "lead": "El parte médico del Xerez CD confirma que el central sufre una rotura compleja del cuerno posterior del menisco externo, que afecta a las dos superficies del menisco. El jugador, de 33 años, pasará por el quirófano y estará de baja entre ocho y doce semanas.",
-    "body": [
-      "El club ha detallado el alcance de la lesión que Fali sufrió el sábado en el último entrenamiento antes del partido ante el Atlético Central y que le obligó a abandonar el terreno de juego. Las primeras pruebas médicas han confirmado una rotura compleja del cuerno posterior del menisco externo. Los servicios médicos del Xerez concretarán el tipo de intervención.",
-      "<strong>Artroscopia: coser o recortar</strong>",
-      "En este tipo de lesiones, la decisión se toma cruzando la resonancia magnética con los objetivos de la temporada. Lo habitual es una artroscopia, con dos opciones: coser el menisco (sutura) o retirar solo la parte dañada (meniscectomía parcial). El objetivo es preservar al máximo la rodilla y alargar la carrera del jugador sin comprometer su rendimiento.",
-      "La elección no es menor. La sutura conserva el menisco, que en el lado externo es clave para la estabilidad de la rodilla, pero exige una recuperación más larga y cicatriza peor cuando el tejido ya tiene desgaste, algo habitual pasados los 30 años. Por eso, en futbolistas de la edad de Fali es frecuente optar por la meniscectomía parcial, que permite volver antes. El tratamiento sin cirugía solo se contempla cuando la rotura es estable, pequeña y no da síntomas en el campo.",
-      "<strong>Baja hasta enero o febrero</strong>",
-      "Con una baja de entre ocho y doce semanas, Fali podría volver entre mediados de enero y mediados de febrero. Se perdería, como mínimo, los seis partidos que quedan hasta la jornada 18, ante el Estepona en Chapín, y como máximo, hasta la jornada 22, en el campo del Don Benito. El Xerez recibe este domingo al Linares Deportivo, a las 18:00, sin el central valenciano."
-    ],
-    "v": 2
-  },
   "art153": {
     "fecha": "2026-11-26",
     "categoria": "noticia",
@@ -1573,6 +1557,23 @@
       "Peregrina, nacido en Minas de Riotinto en 2004 y llegado en verano desde el Córdoba B, es una de las piezas que más ha crecido con Abel Segovia. El domingo empezó en el banquillo ante el Mijas Las Lagunas y respondió como suele: un minuto después de entrar marcó el 1-0 del <a href=\"/noticias/cronicas/2026-12/julito-marca-en-el-93-para-hacer-justicia/\">triunfo en el descuento</a>. Es su segundo gol en liga, tras el que le hizo al Antoniano en la jornada 11.",
       "<strong>Un mercado de entradas y salidas</strong>",
       "El interés del Celta llega en plena planificación del mercado de invierno. Segovia <a href=\"/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/\">ha pedido tres fichajes</a> y ha avisado de que algunos jugadores ya saben que van a salir. Peregrina, por contrato y por rendimiento, no está en ese grupo. Perderlo a mitad de temporada obligaría al Xerez a buscar un cuarto refuerzo, esta vez en el centro del campo."
+    ]
+  },
+  "art174": {
+    "fecha": "2026-12-21",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Mercado de invierno",
+    "title": "Isuskiza, Óscar Lorenzo y Rubén Mesa, las salidas más probables del Xerez",
+    "lead": "El club trabaja en la marcha de tres jugadores que llegaron en verano, según ha podido saber Diario Xerecista. Isuskiza podría volver al Conquense y, en el caso de Rubén Mesa, podrían pesar motivos personales. Sus salidas abrirían hueco a los tres fichajes que pide Abel Segovia.",
+    "body": [
+      "El Xerez CD ya tiene nombres para la operación salida. Según ha podido saber Diario Xerecista, Bittor Isuskiza, Óscar Lorenzo y Rubén Mesa son las tres salidas más probables en el mercado de invierno. En el caso de Isuskiza, una posibilidad es que vuelva al Conquense, el club del que llegó en verano. No se descarta que salga también alguno de los sub-23 de la plantilla.",
+      "Las tres salidas encajan con lo que <a href=\"/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/\">dijo Abel Segovia tras ganar al Mijas</a>: quiere tres fichajes, cada llegada dependerá de una salida y hay futbolistas que ya saben que se marcharán.",
+      "<strong>Titulares con Molist, suplentes con Segovia</strong>",
+      "Isuskiza y Óscar Lorenzo comparten recorrido. Fueron titulares en las primeras jornadas, con Xavi Molist, y han perdido el sitio desde la llegada de Segovia. Isuskiza jugó de inicio las cuatro jornadas de Molist y desde entonces solo ha salido desde el banquillo. Óscar Lorenzo, extremo derecho, no es titular desde la jornada 3 y apenas ha sumado minutos al final de los partidos.",
+      "En el caso de Rubén Mesa, la salida podría deberse a motivos personales, según las mismas fuentes. El delantero de 34 años, que llegó de la Minera, ha sido titular en siete jornadas y todavía no ha marcado en liga.",
+      "<strong>Hueco para un delantero</strong>",
+      "La marcha de Mesa tiene además una consecuencia directa. Diario Xerecista ya informó de que el Xerez <a href=\"/noticias/articulos/2026-12/el-xerez-tiene-cerrada-la-renovacion-de-raul-lopez-y-trabaja-en-la-llegada-de-un-delantero-en-enero/\">busca un delantero para enero</a> y de que la operación dependía de una salida. Con Mesa fuera, el club tendría ese hueco, y la necesidad de gol sería todavía más urgente: Chuma, lesionado, no volverá hasta enero, y el equipo depende de Julito, reconvertido en delantero centro.",
+      "La salida de Óscar Lorenzo dejaría también libre la banda derecha, la que Segovia apuntó como problema al explicar que sus dos extremos más en forma, Zelu y Zequi, rinden en la izquierda."
     ]
   }
 }
