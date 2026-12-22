@@ -1115,20 +1115,6 @@
     "jornadaLabel": "Jornada 12 · Grupo IV",
     "formato": "clasico"
   },
-  "art153": {
-    "fecha": "2026-11-26",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Clasificación",
-    "title": "El Recreativo gana en Sevilla y deja al Xerez a seis puntos del liderato",
-    "lead": "El Recreativo de Huelva venció 1-2 al Sevilla Atlético en el partido aplazado de la jornada 11 y se escapa en cabeza con 27 puntos, seis más que el Xerez CD. El equipo de Abel Segovia, segundo, no puede fallar el domingo ante el Linares Deportivo en Chapín.",
-    "body": [
-      "El conjunto onubense sumó su octava victoria de la temporada y amplía su ventaja en lo más alto. Suma 27 puntos en 12 partidos, con el ataque más goleador del grupo: 30 tantos a favor y solo 9 en contra. El Xerez, con 7 goles encajados, sigue teniendo la defensa menos goleada.",
-      "El Sevilla Atlético, con 14 puntos, cae al decimotercer puesto, el que marca el play out.",
-      "<strong>Un domingo sin margen</strong>",
-      "El Xerez es segundo con 21 puntos, empatado con el Estepona y el Don Benito. La zona alta está muy apretada: solo dos puntos separan al segundo del octavo. El rival del domingo, a las 18:00 en Chapín, es precisamente uno de esos perseguidores: el Linares Deportivo, sexto con 20 puntos, que llega tras ocho jornadas sin perder.",
-      "Un tropiezo en casa alejaría todavía más al Recreativo y pondría en peligro la segunda plaza."
-    ]
-  },
   "art154": {
     "fecha": "2026-11-28",
     "categoria": "noticia",
@@ -1574,6 +1560,22 @@
       "<strong>Hueco para un delantero</strong>",
       "La marcha de Mesa tiene además una consecuencia directa. Diario Xerecista ya informó de que el Xerez <a href=\"/noticias/articulos/2026-12/el-xerez-tiene-cerrada-la-renovacion-de-raul-lopez-y-trabaja-en-la-llegada-de-un-delantero-en-enero/\">busca un delantero para enero</a> y de que la operación dependía de una salida. Con Mesa fuera, el club tendría ese hueco, y la necesidad de gol sería todavía más urgente: Chuma, lesionado, no volverá hasta enero, y el equipo depende de Julito, reconvertido en delantero centro.",
       "La salida de Óscar Lorenzo dejaría también libre la banda derecha, la que Segovia apuntó como problema al explicar que sus dos extremos más en forma, Zelu y Zequi, rinden en la izquierda."
+    ]
+  },
+  "art175": {
+    "fecha": "2026-12-22",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Mercado de invierno",
+    "title": "El Xerez tiene prácticamente cerrado el fichaje de Martín Calderón",
+    "lead": "El centrocampista jerezano, que ya entrena con el primer equipo y es del gusto de Abel Segovia, será jugador azulino en enero salvo sorpresa, según ha podido saber Diario Xerecista. Antes, el club necesita liberar una plaza.",
+    "body": [
+      "El Xerez CD tiene prácticamente cerrado el fichaje de Martín Calderón. Según ha podido saber Diario Xerecista, el centrocampista jerezano será jugador azulino en el mercado de invierno. La operación tiene una condición: antes tiene que producirse una salida en la plantilla.",
+      "<strong>El deseo de Segovia</strong>",
+      "Calderón no es un nombre nuevo en Chapín. Lleva semanas entrenando con el primer equipo, y Abel Segovia no ha ocultado lo que piensa de él. Tras el triunfo ante el Mijas Las Lagunas, el técnico lo definió como «un futbolista que a mí me encanta», destacó su trayectoria y reconoció que le gustaría ficharlo. Fue el único nombre propio que dio <a href=\"/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/\">al hablar del mercado</a>.",
+      "<strong>De la Fábrica a casa</strong>",
+      "Nacido en Jerez en 1999 y formado en los Marianistas, Calderón pasó por la cantera del Sevilla y llegó a la del Real Madrid con 14 años. Jugó en el Castilla, fue <a href=\"https://en.wikipedia.org/wiki/Mart%C3%ADn_Calder%C3%B3n_(footballer,_born_1999)\" target=\"_blank\" rel=\"noopener\">subcampeón de Europa sub-17 con España en 2016</a> y después pasó por el Cádiz, con cesiones al Paços de Ferreira, al Mirandés y al Celta B. En la provincia ya conoce la Segunda Federación: jugó en el Atlético Sanluqueño entre 2024 y 2025.",
+      "<strong>Una salida que le abre la puerta</strong>",
+      "Su llegada depende de que el Xerez libere una plaza. Diario Xerecista ya informó de que <a href=\"/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-y-ruben-mesa-las-salidas-mas-probables-del-xerez/\">Isuskiza, Óscar Lorenzo y Rubén Mesa son las salidas más probables</a>. La de Isuskiza, que juega en su misma posición y podría volver al Conquense, sería la que más sentido tendría para hacerle sitio. Es una lectura de este periódico, no una información del club."
     ]
   }
 }

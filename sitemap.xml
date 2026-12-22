@@ -658,24 +658,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/la-foto-del-partido/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-win-in-seville-and-leave-xerez-six-points-off-the-top/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-win-in-seville-and-leave-xerez-six-points-off-the-top/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/recreativo-win-in-seville-and-leave-xerez-six-points-off-the-top/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-recreativo-gana-en-sevilla-y-deja-al-xerez-a-seis-puntos-del-liderato/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1052,5 +1034,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-y-ruben-mesa-las-salidas-mas-probables-del-xerez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-and-ruben-mesa-the-most-likely-departures-from-xerez/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-y-ruben-mesa-las-salidas-mas-probables-del-xerez/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-all-but-agreed-the-signing-of-martin-calderon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-all-but-agreed-the-signing-of-martin-calderon/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-all-but-agreed-the-signing-of-martin-calderon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
   </url>
 </urlset>

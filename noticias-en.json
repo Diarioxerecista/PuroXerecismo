@@ -1115,20 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art153": {
-    "fecha": "2026-11-26",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Table",
-    "title": "Recreativo win in Seville and leave Xerez six points off the top",
-    "lead": "Recreativo de Huelva beat Sevilla Atlético 1-2 in the postponed matchday 11 fixture and pull clear at the top with 27 points, six more than Xerez CD. Abel Segovia's side, in second place, cannot afford to slip up on Sunday against Linares Deportivo at Chapín.",
-    "body": [
-      "The Huelva side claimed their eighth win of the season and extend their lead at the top. They have 27 points from 12 matches, with the most prolific attack in the group: 30 goals scored and only 9 conceded. Xerez, with 7 goals conceded, still have the meanest defence.",
-      "Sevilla Atlético, on 14 points, drop to thirteenth, the play-out position.",
-      "<strong>A Sunday with no margin for error</strong>",
-      "Xerez are second with 21 points, level with Estepona and Don Benito. The top of the table is very tight: just two points separate second from eighth. Sunday's opponents, at 18:00 at Chapín, are one of those chasers: Linares Deportivo, sixth with 20 points, who arrive unbeaten in eight matchdays.",
-      "A slip-up at home would leave Recreativo even further ahead and put second place at risk."
-    ]
-  },
   "art154": {
     "fecha": "2026-11-28",
     "categoria": "noticia",
@@ -1574,6 +1560,22 @@
       "<strong>Room for a striker</strong>",
       "Mesa’s departure would also have a direct consequence. Diario Xerecista has already reported that Xerez <a href=\"/en/noticias/articulos/2026-12/xerez-have-raul-lopezs-renewal-agreed-and-are-working-on-signing-a-striker-in-january/\">are looking for a striker for January</a> and that the deal depended on a departure. With Mesa gone, the club would have that space, and the need for goals would be even more pressing: Chuma, injured, will not return until January, and the team depend on Julito, converted into a centre-forward.",
       "Óscar Lorenzo’s departure would also free up the right flank, the one Segovia pointed to as a problem when he explained that his two wingers in the best form, Zelu and Zequi, both perform on the left."
+    ]
+  },
+  "art175": {
+    "fecha": "2026-12-22",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Winter transfer window",
+    "title": "Xerez have all but agreed the signing of Martín Calderón",
+    "lead": "The midfielder from Jerez, who is already training with the first team and is admired by Abel Segovia, will barring surprises be a Xerez player in January, Diario Xerecista has learned. First, the club need to free up a place.",
+    "body": [
+      "Xerez CD have all but agreed the signing of Martín Calderón. Diario Xerecista has learned that the midfielder from Jerez will become a Xerez player in the winter transfer window. The deal has one condition: a player has to leave the squad first.",
+      "<strong>Segovia’s wish</strong>",
+      "Calderón is not a new name at Chapín. He has been training with the first team for weeks, and Abel Segovia has made no secret of what he thinks of him. After the win over Mijas Las Lagunas, the coach described him as “a player I love”, praised his career and admitted he would like to sign him. He was the only player Segovia named <a href=\"/en/noticias/articulos/2026-12/abel-segovia-puts-a-number-on-the-transfer-window-we-need-three-players/\">when talking about the transfer window</a>.",
+      "<strong>From La Fábrica back home</strong>",
+      "Born in Jerez in 1999 and brought up at Marianistas, Calderón went through Sevilla’s academy and joined Real Madrid’s at the age of 14. He played for Castilla, was a <a href=\"https://en.wikipedia.org/wiki/Mart%C3%ADn_Calder%C3%B3n_(footballer,_born_1999)\" target=\"_blank\" rel=\"noopener\">European Under-17 runner-up with Spain in 2016</a>, and then moved on to Cádiz, with loan spells at Paços de Ferreira, Mirandés and Celta B. He already knows the Segunda Federación in the province: he played for Atlético Sanluqueño between 2024 and 2025.",
+      "<strong>A departure that opens the door</strong>",
+      "His arrival depends on Xerez freeing up a place. Diario Xerecista has already reported that <a href=\"/en/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-and-ruben-mesa-the-most-likely-departures-from-xerez/\">Isuskiza, Óscar Lorenzo and Rubén Mesa are the most likely departures</a>. Isuskiza’s, as he plays in the same position and could return to Conquense, would make the most sense to make room for him. That is this newspaper’s reading, not information from the club."
     ]
   }
 }

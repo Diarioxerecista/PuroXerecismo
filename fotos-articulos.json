@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art153": {
-    "foto": "fotos/publicadas/xerez-antoniano-j11-isma-conduce.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art154": {
     "foto": "fotos/publicadas/xerez-donbenito-j3-chapin-grada.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -237,5 +233,10 @@
     "foto": "fotos/publicadas/xerez-badajoz-j2-gol-isuskiza.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 45%"
+  },
+  "art175": {
+    "foto": "fotos/publicadas/xerez-cd-primer-entreno-pretemporada-2026-27.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 55%"
   }
 }
