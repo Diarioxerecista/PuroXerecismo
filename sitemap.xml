@@ -658,24 +658,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/la-foto-del-partido/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-11/xerez-v-mijas-las-lagunas-on-20-december-at-five-in-the-afternoon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-11/el-xerez-mijas-las-lagunas-el-20-de-diciembre-a-las-cinco-de-la-tarde/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/cronicas/2026-11/imparable/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1052,5 +1034,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-all-but-agreed-the-signing-of-martin-calderon/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-the-third-meanest-defence-in-spains-top-four-tiers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-the-third-meanest-defence-in-spains-top-four-tiers/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-the-third-meanest-defence-in-spains-top-four-tiers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/"/>
   </url>
 </urlset>

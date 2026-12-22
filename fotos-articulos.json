@@ -143,10 +143,6 @@
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 35%"
   },
-  "art154": {
-    "foto": "fotos/publicadas/xerez-donbenito-j3-chapin-grada.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art155": {
     "foto": "fotos/publicadas/xerez-linares-j13-celebracion-zequi.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -238,5 +234,10 @@
     "foto": "fotos/publicadas/xerez-cd-primer-entreno-pretemporada-2026-27.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 55%"
+  },
+  "art176": {
+    "foto": "fotos/publicadas/xerez-donbenito-j3-pantoja-parada.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 40%"
   }
 }

@@ -1115,18 +1115,6 @@
     "jornadaLabel": "Matchday 12 · Group IV",
     "formato": "clasico"
   },
-  "art154": {
-    "fecha": "2026-11-28",
-    "categoria": "noticia",
-    "eyebrow": "Segunda RFEF · Matchday 16",
-    "title": "Xerez v Mijas Las Lagunas on 20 December at five in the afternoon",
-    "lead": "Xerez CD will host Mijas Las Lagunas on Sunday 20 December at 17:00 at Chapín, on matchday 16 of Group IV of Segunda RFEF. It will be the last match of the year for Abel Segovia's side.",
-    "body": [
-      "The match against the Málaga side will bring 2026 to a close for Xerez, who will not play again until 10 January, away to Salerm Puente Genil. Mijas Las Lagunas are tenth with 15 points, six fewer than Xerez, who are second with 21.",
-      "<strong>A December with three different kick-off times</strong>",
-      "Before hosting Mijas, Xerez will play three more matches. This Sunday they host Linares Deportivo at Chapín at 18:00. On 6 December they visit Las Palmas Atlético at 12:30 (11:30 Canary Islands time). On the 13th they play Sevilla Atlético at the Jesús Navas stadium at 11:30."
-    ]
-  },
   "art155": {
     "fecha": "2026-11-29",
     "categoria": [
@@ -1576,6 +1564,24 @@
       "Born in Jerez in 1999 and brought up at Marianistas, Calderón went through Sevilla’s academy and joined Real Madrid’s at the age of 14. He played for Castilla, was a <a href=\"https://en.wikipedia.org/wiki/Mart%C3%ADn_Calder%C3%B3n_(footballer,_born_1999)\" target=\"_blank\" rel=\"noopener\">European Under-17 runner-up with Spain in 2016</a>, and then moved on to Cádiz, with loan spells at Paços de Ferreira, Mirandés and Celta B. He already knows the Segunda Federación in the province: he played for Atlético Sanluqueño between 2024 and 2025.",
       "<strong>A departure that opens the door</strong>",
       "His arrival depends on Xerez freeing up a place. Diario Xerecista has already reported that <a href=\"/en/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-and-ruben-mesa-the-most-likely-departures-from-xerez/\">Isuskiza, Óscar Lorenzo and Rubén Mesa are the most likely departures</a>. Isuskiza’s, as he plays in the same position and could return to Conquense, would make the most sense to make room for him. That is this newspaper’s reading, not information from the club."
+    ]
+  },
+  "art176": {
+    "fecha": "2026-12-22",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Analysis",
+    "title": "Xerez, the third-meanest defence in Spain’s top four tiers",
+    "lead": "Only Castellón and Sestao River have conceded fewer than Xerez between Primera and Segunda Federación. Nine goals in 16 matchdays explain why Xerez end the year in the play-off places despite their problems scoring.",
+    "body": [
+      "Xerez CD close 2026 with one of the best defences in the country. They have conceded nine goals in 16 matchdays and, among all the teams in Primera, Segunda, Primera Federación and Segunda Federación, only two have done better: Castellón, with six in the Segunda División, and Sestao River, with eight in Group I of the Segunda Federación.",
+      "<div style=\"overflow-x:auto;margin:0 0 22px\"><table style=\"width:100%;border-collapse:collapse;font-size:15px\"><thead><tr><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:left\">Team</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:left\">Division</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:center\">P</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:center\">GA</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:center\">Average</th></tr></thead><tbody><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Castellón</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Segunda</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">19</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">6</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">0.32</td></tr><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Sestao River</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Segunda Federación</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">16</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">8</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">0.50</td></tr><tr style=\"background:#e8eef7;font-weight:700\"><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Xerez CD</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Segunda Federación</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">16</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">9</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">0.56</td></tr><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Betis B</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Segunda Federación</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">15</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">10</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">0.67</td></tr></tbody></table></div>",
+      "The order is the same if you look at the average per game. In Primera, the team with the fewest conceded is Real Madrid, with 14 in 18 games.",
+      "<strong>Eight clean sheets</strong>",
+      "Xerez have kept a clean sheet in half of their games. They put together four in a row, from matchday 10 to matchday 13, and have conceded more than one goal in only one game, the 1-2 against Badajoz on matchday two. Since Abel Segovia arrived they have conceded six in twelve games.",
+      "<strong>Two constants and five centre-back pairings</strong>",
+      "Carlos Pantoja and Chacartegui have started all 16 matchdays. Around them, almost everything has changed. Because of injuries, suspensions and coaching decisions, Xerez have used five different centre-back pairings among Moi, Manu Galán, Josete and Fali, and performances have not suffered.",
+      "<strong>What is missing up front</strong>",
+      "The other side of the coin is the attack. Xerez have scored 20 goals, 15 fewer than Recreativo, the leaders. With this defence, one goal is usually enough to take something from a game, although <a href=\"/en/noticias/cronicas/2026-12/julito-scores-in-the-93rd-minute-to-see-justice-done/\">they needed two against Mijas</a>. Competing for first place will take something more, and that is where <a href=\"/en/noticias/articulos/2026-12/abel-segovia-puts-a-number-on-the-transfer-window-we-need-three-players/\">the January window</a> comes in."
     ]
   }
 }
