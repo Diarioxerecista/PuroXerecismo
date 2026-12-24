@@ -113,6 +113,9 @@ h1{
   flex-shrink:0;transition:opacity .15s ease;
 }
 .share-x-btn:hover{opacity:0.85;color:var(--azul-profundo);}
+.share-x-btn.share-ig-btn{background:var(--azul-profundo);color:#fff;}
+.share-x-btn.share-ig-btn:hover{color:#fff;}
+.n-meta-row .byline{margin-right:auto;}
 .back-link{
   display:inline-flex;align-items:center;gap:6px;font-family:'Space Mono',monospace;
   font-size:12px;font-weight:700;color:var(--azul-medio);text-decoration:none;

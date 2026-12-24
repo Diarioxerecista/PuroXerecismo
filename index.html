@@ -550,6 +550,8 @@
     align-items:center;
     justify-content:center;
   }
+  .ad-slot-libre{width:auto;padding:0 16px;border:1px dashed var(--azul-medio);background:none;color:var(--azul-medio);font-family:'Space Mono',monospace;font-size:11px;font-weight:700;white-space:nowrap;cursor:pointer;}
+  .ad-slot-libre:hover{background:var(--azul-profundo);border-color:var(--azul-profundo);color:#fff;}
   .ad-slot-small span{
     font-family:'Space Mono',monospace;
     font-size:9px;
@@ -601,6 +603,9 @@
   @media (max-width:400px){
     .ad-banner-top .ad-label{display:none;}
   }
+  .share-x-btn.share-ig-btn{background:var(--azul-profundo);color:#fff;}
+  .share-x-btn.share-ig-btn:hover{color:#fff;}
+
   /* Botón de Instagram, sobre Xerez TV */
   .ig-btn{display:flex;align-items:center;gap:12px;margin-top:18px;padding:12px 14px;border-radius:3px;background:var(--azul-profundo);border-left:4px solid var(--oro);color:#fff;text-decoration:none;}
   .ig-btn:hover{background:var(--azul-medio);color:#fff;}
@@ -1581,18 +1586,6 @@
     setTimeout(function(){
       document.documentElement.classList.remove('con-entrada');
     }, 680);
-    reproducirHimno();
-  }
-
-  function reproducirHimno(){
-    var a = document.getElementById('himnoAudio');
-    var w = document.getElementById('audioFlotante');
-    a.play().then(function(){
-      w.classList.add('tocando');
-    }).catch(function(){
-      /* el navegador bloqueó el autoplay; el usuario podrá darle al botón */
-    });
-    w.classList.add('visible');
   }
 
   function toggleHimno(){
@@ -1616,12 +1609,8 @@
     document.getElementById('afIconPause').style.display='none';
   });
 
-  // Intentamos reproducir el himno nada más cargar la página (sin esperar
-  // al clic en "Entrar"). Si el navegador bloquea el autoplay con sonido
-  // -algo habitual en la primera visita, según la política de cada
-  // navegador- el reproductor flotante queda visible para activarlo con un
-  // clic manual.
-  reproducirHimno();
+  // El himno no suena solo: queda el botón a la vista para quien quiera oírlo.
+  document.getElementById('audioFlotante').classList.add('visible');
 </script>
 
 <div class="topbar">
@@ -1673,9 +1662,6 @@
   <div class="ad-banner-top">
     <span class="ad-label">Colaboradores</span>
     <div class="ad-slots" id="colaboradoresSlots">
-      <div class="ad-slot-small ad-slot-vacio"><span>Logo patrocinador</span></div>
-      <div class="ad-slot-small ad-slot-vacio"><span>Logo patrocinador</span></div>
-      <div class="ad-slot-small ad-slot-vacio"><span>Logo patrocinador</span></div>
     </div>
   </div>
 </div>
@@ -2393,9 +2379,8 @@
             +(c.url ? '</a>' : '')
             +'</div>';
         }).join('');
-        // Rellenar huecos vacíos hasta 3
-        var vacios = Math.max(0, 3 - activos.length);
-        for(var i=0;i<vacios;i++) html += '<div class="ad-slot-small ad-slot-vacio"><span>Logo patrocinador</span></div>';
+        // Un único hueco libre, que lleva a Contacto (con 3 patrocinadores ya no sale)
+        if(activos.length < 3) html += '<button type="button" class="ad-slot-small ad-slot-vacio ad-slot-libre" onclick="irAContacto()">'+t('publiHueco')+'</button>';
         slots.innerHTML = html;
   }
 
@@ -2928,7 +2913,7 @@
       calendarioIntro: 'Calendario oficial del Xerez CD en el Grupo IV de Segunda Federación. Temporada 2026/27. Los resultados se irán actualizando jornada a jornada.',
       clasificacionTitulo: 'Clasificación',
       clasificacionIntro: function(j, f){ return 'Temporada 2026/27' + (j ? (f ? ' · Clasificación provisional de la jornada ' + j + ' (falta' + (f===1?' 1 partido':'n ' + f + ' partidos') + ')' : ' · Clasificación tras la jornada ' + j) : '') + '. El Grupo IV de Segunda Federación reúne a clubes de Andalucía, Canarias y Extremadura. La tabla se actualiza al cerrarse cada jornada.'; },
-      igSiguenos: 'Síguenos en Instagram',
+      igSiguenos: 'Síguenos en Instagram', publiHueco: 'Tu negocio aquí →',
       contacto: 'Contacto', contactoIntro: '\u00bfTienes informaci\u00f3n, fotos o quieres colaborar con el Diario Xerecista? Escr\u00edbenos.'
     },
     en: {
@@ -2968,7 +2953,7 @@
       calendarioIntro: 'Official Xerez CD fixtures in Group IV of the Segunda Federación. 2026/27 season. Results will be updated matchday by matchday.',
       clasificacionTitulo: 'Standings',
       clasificacionIntro: function(j, f){ return '2026/27 season' + (j ? (f ? ' · Provisional standings for matchday ' + j + ' (' + f + ' match' + (f===1?'':'es') + ' still to play)' : ' · Standings after matchday ' + j) : '') + '. Group IV of the Segunda Federación brings together clubs from Andalusia, the Canary Islands and Extremadura. The table is updated as each matchday is completed.'; },
-      igSiguenos: 'Follow us on Instagram',
+      igSiguenos: 'Follow us on Instagram', publiHueco: 'Your business here →',
       contacto: 'Contact', contactoIntro: 'Got a tip, photos or want to contribute to Diario Xerecista? Get in touch.'
     }
   };
@@ -3005,6 +2990,7 @@
     document.querySelector('#view-plantilla .section-head h2').textContent = t('plantillaTitulo');
     document.querySelector('#view-contacto .section-head h2').textContent = t('contacto');
     document.querySelector('#view-contacto .contacto-intro').textContent = t('contactoIntro');
+    const huecoPubli = document.querySelector('.ad-slot-libre'); if(huecoPubli) huecoPubli.textContent = t('publiHueco');
     const pieContacto = document.getElementById('pieContacto'); if(pieContacto) pieContacto.textContent = t('contacto');
     document.querySelectorAll('[data-t]').forEach(function(el){ var v = t(el.dataset.t); if(typeof v === 'string') el.textContent = v; });
     document.getElementById('calTitulo').textContent = t('calendarioTitulo');
@@ -3251,8 +3237,9 @@
       ${bodyHtml}
       ${quoteHtml}
       <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid var(--linea);">
-        <span class="byline">${a.autor || t('redaccion')} — ${formatearFecha(a.fecha)}</span>
+        <span class="byline" style="margin-right:auto;">${a.autor || t('redaccion')} — ${formatearFecha(a.fecha)}</span>
         <a href="${shareUrl}" target="_blank" rel="noopener" class="share-x-btn">${compartirTexto}</a>
+        <a href="https://www.instagram.com/diarioxerecista/" target="_blank" rel="noopener" class="share-x-btn share-ig-btn">${t('igSiguenos')}</a>
       </div>
     `;
     showView('articulo');
