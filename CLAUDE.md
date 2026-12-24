@@ -125,6 +125,10 @@ La portada necesita al menos 17 artículos no-"historias" (1 destacado + 4 en ba
 - Foto propia desde el campo: el botón de la página abre la subida de GitHub en `fotos/partido/`; `kit-redes.yml` la pasa a `fotos/publicadas/<local>-<visitante>-jN-grada-N.jpg` (1400 px, q82) y rehace la imagen. Prueba manual: Actions → "Tuit del partido" → Run workflow → `prueba` (último partido jugado, goleadores de su crónica).
 - No publica nada en X (eso lo hace siempre el usuario).
 
+### Página «Redes» (invisible, `redes/`)
+- www.diarioxerecista.es/redes/ (noindex, sin enlaces desde la web): los 8 últimos artículos con texto e imagen vertical (1080×1350) listos para que el usuario publique en X e Instagram desde el móvil. No publica nada sola.
+- Al publicar un artículo: escribir sus textos en `redes/textos.json` (`{"artNN": {"x": "…", "ig": "…"}}`, sin enlace ni hashtags, que se añaden solos; sin entrada usa titular y entradilla) y ejecutar `scripts/pagina_redes.py` (requiere Pillow) antes del commit. Si cambia una foto o un titular, con `--rehacer`. El HTML sale de `scripts/plantilla-redes.html`; no editar `redes/index.html` a mano.
+
 ## Clasificación (`clasificacion.json`)
 - `{ actualizado, jornada, fuente, equipos: [{ nombre, escudo, pj, pts, gf, gc }] }`. 18 equipos.
 - Con los resultados de una jornada: sumar pj, gf, gc y pts (3/1/0) a los 18, ordenar por pts → diferencia de goles → goles a favor, y subir `jornada` y `actualizado`. Comprobar antes que `jornada` es la anterior (no sumar dos veces).

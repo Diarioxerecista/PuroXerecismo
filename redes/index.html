@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Redes · Diario Xerecista</title>
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Redes DX">
+<style>
+  :root{--azul:#0d2c54;--oro:#c9a24b;--fondo:#f3f5f9;--texto:#111;--suave:#5b6577;--borde:#d9dee8;--caja:#fff}
+  @media (prefers-color-scheme:dark){:root{--fondo:#0d1420;--texto:#eef2f8;--suave:#9aa6b8;--borde:#26324a;--caja:#152033}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  main{max-width:520px;margin:0 auto;padding:16px 16px 90px}
+  h1{font-size:22px;margin:0 0 2px}
+  .intro{color:var(--suave);font-size:14px;margin:0 0 14px}
+  details{background:var(--caja);border:1px solid var(--borde);border-radius:14px;margin:0 0 12px;overflow:hidden}
+  summary{display:flex;gap:12px;align-items:center;padding:10px;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary img{width:64px;height:80px;object-fit:cover;border-radius:8px;flex:none}
+  .meta{display:block;color:var(--suave);font-size:12px}
+  summary b{font-size:15px;line-height:1.3}
+  .dentro{padding:4px 12px 14px}
+  .foto{width:100%;border-radius:10px;display:block;margin-bottom:12px}
+  .pest{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:10px}
+  button{font:inherit;cursor:pointer}
+  .pest button{padding:11px 2px;border-radius:10px;border:1px solid var(--borde);background:transparent;color:var(--texto);font-size:15px;font-weight:600}
+  .pest button[aria-pressed=true]{background:var(--azul);color:#fff;border-color:var(--oro)}
+  textarea{width:100%;height:250px;border:1px solid var(--borde);border-radius:10px;padding:11px;font:inherit;font-size:16px;background:var(--fondo);color:var(--texto);resize:vertical}
+  .cuenta{font-size:12px;color:var(--suave);text-align:right;min-height:18px}
+  .cuenta.mal{color:#c0392b;font-weight:700}
+  .btn{display:block;width:100%;padding:15px;border-radius:12px;border:0;background:var(--azul);color:#fff;font-size:17px;font-weight:700;margin-top:8px}
+  .btn.sec{background:transparent;color:var(--texto);border:1px solid var(--borde);font-size:15px;padding:12px}
+  .nota{font-size:13px;color:var(--suave);margin:8px 0 0}
+  #toast{position:fixed;left:16px;right:16px;bottom:20px;max-width:488px;margin:auto;background:#111;color:#fff;border:1px solid var(--oro);border-radius:12px;padding:13px;text-align:center;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+  #toast.on{opacity:1}
+</style>
+</head>
+<body>
+<main>
+  <h1>Redes</h1>
+  <p class="intro">Toca una noticia, elige la red y publica. Puedes cambiar el texto antes.</p>
+  <div id="lista"></div>
+</main>
+<div id="toast" role="status"></div>
+<script>
+const DATOS = [{"id": "art176", "fecha": "22/12/2026", "tipo": "Análisis", "titulo": "El Xerez, tercer equipo menos goleado de las cuatro primeras categorías", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/", "v": 270192, "x": "Solo Castellón (6) y Sestao River (8) han encajado menos goles que el Xerez (9) entre Primera y Segunda Federación.\n\nOcho porterías a cero en 16 jornadas.\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tercer-equipo-menos-goleado-de-las-cuatro-primeras-categorias/\n\n#XerezCD", "ig": "Solo dos equipos han encajado menos goles que el Xerez entre Primera y Segunda Federación.\n\nCastellón: 6\nSestao River: 8\nXerez CD: 9\n\nOcho porterías a cero en 16 jornadas, con Carlos Pantoja y Chacartegui titulares en todas.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art175", "fecha": "22/12/2026", "tipo": "Noticia", "titulo": "El Xerez tiene prácticamente cerrado el fichaje de Martín Calderón", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/", "v": 263884, "x": "El Xerez tiene prácticamente cerrado el fichaje de Martín Calderón\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-practicamente-cerrado-el-fichaje-de-martin-calderon/\n\n#XerezCD", "ig": "El Xerez tiene prácticamente cerrado el fichaje de Martín Calderón\n\nEl centrocampista jerezano, que ya entrena con el primer equipo y es del gusto de Abel Segovia, será jugador azulino en enero salvo sorpresa, según ha podido saber Diario Xerecista. Antes, el club necesita liberar una plaza.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art174", "fecha": "21/12/2026", "tipo": "Noticia", "titulo": "Isuskiza, Óscar Lorenzo y Rubén Mesa, las salidas más probables del Xerez", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-y-ruben-mesa-las-salidas-mas-probables-del-xerez/", "v": 263109, "x": "Isuskiza, Óscar Lorenzo y Rubén Mesa, las salidas más probables del Xerez\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/isuskiza-oscar-lorenzo-y-ruben-mesa-las-salidas-mas-probables-del-xerez/\n\n#XerezCD", "ig": "Isuskiza, Óscar Lorenzo y Rubén Mesa, las salidas más probables del Xerez\n\nEl club trabaja en la marcha de tres jugadores que llegaron en verano, según ha podido saber Diario Xerecista. Isuskiza podría volver al Conquense y, en el caso de Rubén Mesa, podrían pesar motivos personales. Sus salidas abrirían hueco a los tres fichajes que pide Abel Segovia.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art173", "fecha": "21/12/2026", "tipo": "Noticia", "titulo": "El Celta insiste en Mario Peregrina pese a su renovación con el Xerez", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/el-celta-insiste-en-mario-peregrina-pese-a-su-renovacion-con-el-xerez/", "v": 241325, "x": "El Celta insiste en Mario Peregrina pese a su renovación con el Xerez\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/el-celta-insiste-en-mario-peregrina-pese-a-su-renovacion-con-el-xerez/\n\n#XerezCD", "ig": "El Celta insiste en Mario Peregrina pese a su renovación con el Xerez\n\nEl filial celeste quiere incorporar en enero al centrocampista de Riotinto, según fuentes cercanas al jugador consultadas por Diario Xerecista. El Xerez, que lo renovó hace un mes hasta 2028, quiere que siga al menos hasta final de temporada.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art172", "fecha": "20/12/2026", "tipo": "Noticia", "titulo": "Abel Segovia pone cifra al mercado: «Necesitamos tres jugadores»", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/", "v": 235380, "x": "Abel Segovia pone cifra al mercado: «Necesitamos tres jugadores»\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-pone-cifra-al-mercado-necesitamos-tres-jugadores/\n\n#XerezCD", "ig": "Abel Segovia pone cifra al mercado: «Necesitamos tres jugadores»\n\nEl técnico del Xerez avisa de que no dará el visto bueno a fichajes que no mejoren la plantilla y confirma que algunos futbolistas ya saben que van a salir. Martín Calderón, que entrena con el equipo, es el único nombre que ha puesto sobre la mesa.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art171", "fecha": "20/12/2026", "tipo": "Crónica", "titulo": "Julito marca en el 93 para hacer justicia (2-1)", "url": "https://www.diarioxerecista.es/noticias/cronicas/2026-12/julito-marca-en-el-93-para-hacer-justicia/", "v": 201407, "x": "Julito marca en el 93 para hacer justicia (2-1)\n\nhttps://www.diarioxerecista.es/noticias/cronicas/2026-12/julito-marca-en-el-93-para-hacer-justicia/\n\n#XerezCD", "ig": "Julito marca en el 93 para hacer justicia (2-1)\n\nEl Xerez perdonó durante toda la tarde y estuvo a punto de pagarlo. Peregrina marcó al minuto de salir del banquillo, Paco Ariza empató con un zurdazo a la escuadra y Julito dio el triunfo en el descuento ante un Mijas con diez. Los azulinos cierran 2026 terceros, con nueve jornadas sin perder.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art170", "fecha": "16/12/2026", "tipo": "Noticia", "titulo": "El Xerez tiene cerrada la renovación de Raúl López y busca un delantero para enero", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-cerrada-la-renovacion-de-raul-lopez-y-trabaja-en-la-llegada-de-un-delantero-en-enero/?v=2", "v": 224870, "x": "El Xerez tiene cerrada la renovación de Raúl López y busca un delantero para enero\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-tiene-cerrada-la-renovacion-de-raul-lopez-y-trabaja-en-la-llegada-de-un-delantero-en-enero/?v=2\n\n#XerezCD", "ig": "El Xerez tiene cerrada la renovación de Raúl López y busca un delantero para enero\n\nEl centrocampista jerezano, titular en catorce de las quince jornadas, seguirá de azulino a falta de anuncio oficial, según ha podido saber Diario Xerecista. La llegada de un punta es más compleja: antes tiene que salir un jugador.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}, {"id": "art169", "fecha": "13/12/2026", "tipo": "Noticia", "titulo": "Abel Segovia, descontento con el resultado: «Se nos han escapado vivos»", "url": "https://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/", "v": 229201, "x": "Abel Segovia, descontento con el resultado: «Se nos han escapado vivos»\n\nhttps://www.diarioxerecista.es/noticias/articulos/2026-12/abel-segovia-descontento-con-el-resultado-se-nos-han-escapado-vivos/\n\n#XerezCD", "ig": "Abel Segovia, descontento con el resultado: «Se nos han escapado vivos»\n\nEl entrenador del Xerez CD lamentó el 0-0 ante el Sevilla Atlético. A su juicio, el equipo tuvo ocasiones de sobra para ganar y le faltó acierto. Esta vez no dio el punto por bueno.\n\n📲 La noticia completa, en diarioxerecista.es\n\n#XerezCD #DiarioXerecista #SegundaFederación #Jerez"}];
+const REDES = {
+  x:  {n:'X',         b:'Abrir X con el texto',            p:'La imagen sale sola con el enlace.'},
+  ig: {n:'Instagram', b:'Copiar texto y compartir imagen', p:'Elige Instagram en el menú y pega el texto en el pie de foto.'}
+};
+const el = (t, p={}, ...h) => { const e = Object.assign(document.createElement(t), p); e.append(...h); return e; };
+let reloj;
+function aviso(t){ const c = document.getElementById('toast'); c.textContent = t; c.classList.add('on'); clearTimeout(reloj); reloj = setTimeout(() => c.classList.remove('on'), 3500); }
+function copiar(ta){
+  const viejo = () => { ta.focus(); ta.select(); document.execCommand('copy'); };
+  if(navigator.clipboard) navigator.clipboard.writeText(ta.value).catch(viejo); else viejo();
+}
+const largoX = s => [...s.replace(/https?:\/\/\S+/g, 'x'.repeat(23))].length;
+
+DATOS.forEach((d, i) => {
+  const src = 'img/' + d.id + '.jpg?v=' + d.v;
+  let red = 'x', fichero = null;
+  const ta = el('textarea', {value: d.x, ariaLabel: 'Texto'});
+  const cuenta = el('div', {className:'cuenta'});
+  const textos = {x:d.x, ig:d.ig};
+  const pest = el('div', {className:'pest'});
+  const btn = el('button', {className:'btn', type:'button'});
+  const nota = el('p', {className:'nota'});
+  const contar = () => { const n = largoX(ta.value); cuenta.textContent = red === 'x' ? n + ' / 280' : ''; cuenta.className = 'cuenta' + (red === 'x' && n > 280 ? ' mal' : ''); };
+  function poner(r){
+    textos[red] = ta.value; red = r; ta.value = textos[r]; btn.textContent = REDES[r].b; nota.textContent = REDES[r].p;
+    [...pest.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.r === r)); contar();
+  }
+  for(const r in REDES){ const b = el('button', {type:'button', textContent:REDES[r].n, onclick:() => poner(r)}); b.dataset.r = r; pest.append(b); }
+  ta.oninput = contar;
+  function guardar(){ const a = el('a', {href:src, download:'diario-xerecista-' + d.id + '.jpg'}); document.body.append(a); a.click(); a.remove(); }
+  async function compartir(){
+    // La imagen ya está cargada: el menú de compartir solo se abre si se pide justo al tocar.
+    if(fichero && navigator.canShare && navigator.canShare({files:[fichero]})){
+      try{ await navigator.share({files:[fichero]}); } catch(e){ if(e.name !== 'AbortError') guardar(); }
+    } else guardar();
+  }
+  btn.onclick = () => {
+    const t = encodeURIComponent(ta.value);
+    if(red === 'x') window.open('https://x.com/intent/tweet?text=' + t, '_blank', 'noopener');
+    else { copiar(ta); aviso('Texto copiado: pégalo en Instagram'); compartir(); }
+  };
+  const caja = el('details', {}, 
+    el('summary', {}, el('img', {src, alt:'', loading:'lazy'}), el('span', {}, el('span', {className:'meta', textContent:d.tipo + ' · ' + d.fecha}), el('b', {textContent:d.titulo}))),
+    el('div', {className:'dentro'}, el('img', {className:'foto', src, alt:'Imagen para redes', loading:'lazy'}), pest, ta, cuenta, btn, nota,
+      el('button', {className:'btn sec', type:'button', textContent:'Solo copiar el texto', onclick:() => { copiar(ta); aviso('Texto copiado'); }}),
+      el('button', {className:'btn sec', type:'button', textContent:'Solo compartir o guardar la imagen', onclick:compartir})));
+  caja.ontoggle = async () => {
+    if(!caja.open || fichero) return;
+    try{ const r = await fetch(src); if(r.ok) fichero = new File([await r.blob()], d.id + '.jpg', {type:'image/jpeg'}); } catch(e){}
+  };
+  poner('x'); if(i === 0) caja.open = true;
+  document.getElementById('lista').append(caja);
+});
+</script>
+</body>
+</html>
