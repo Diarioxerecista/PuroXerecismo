@@ -39,7 +39,7 @@
         "addressRegion": "Andalucía",
         "addressCountry": "ES"
       },
-      "sameAs": ["https://twitter.com/Puroxerecismo"]
+      "sameAs": ["https://twitter.com/Puroxerecismo", "https://www.instagram.com/diarioxerecista/"]
     },
     {
       "@type": "WebSite",
@@ -592,6 +592,13 @@
   @media (max-width:400px){
     .ad-banner-top .ad-label{display:none;}
   }
+  /* Botón de Instagram, sobre Xerez TV */
+  .ig-btn{display:flex;align-items:center;gap:12px;margin-top:18px;padding:12px 14px;border-radius:3px;background:var(--azul-profundo);border-left:4px solid var(--oro);color:#fff;text-decoration:none;}
+  .ig-btn:hover{background:var(--azul-medio);color:#fff;}
+  .ig-btn svg{width:26px;height:26px;flex:none;}
+  .ig-btn strong{display:block;font-size:15px;line-height:1.25;}
+  .ig-btn span span{display:block;font-family:'Space Mono',monospace;font-size:12px;opacity:0.85;}
+
   /* Xerez TV: último vídeo o directo del canal oficial (lista de subidas de YouTube) */
   .tv-box{margin-top:18px;}
   .tv-box-head{display:flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:var(--azul-medio);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:8px;}
@@ -1862,6 +1869,10 @@
           <span class="contacto-item-label">𝕏 (Twitter)</span>
           <span class="contacto-item-value">@Puroxerecismo</span>
         </a>
+        <a href="https://www.instagram.com/diarioxerecista/" target="_blank" rel="noopener" class="contacto-item">
+          <span class="contacto-item-label">Instagram</span>
+          <span class="contacto-item-value">@diarioxerecista</span>
+        </a>
       </div>
     </div>
   </section>
@@ -1886,6 +1897,7 @@
   <div class="wrap" style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.12);">
     <span style="font-family:'Space Mono',monospace;font-size:11px;opacity:0.7;">PuroXerecismo 2026</span>
     <a href="https://x.com/Puroxerecismo" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:#fff;background:#000;padding:6px 14px;border-radius:3px;text-decoration:none;letter-spacing:0.04em;">𝕏 &nbsp;@Puroxerecismo</a>
+    <a href="https://www.instagram.com/diarioxerecista/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:#fff;background:var(--azul-medio);padding:6px 14px;border-radius:3px;text-decoration:none;letter-spacing:0.04em;">Instagram &nbsp;@diarioxerecista</a>
     <span style="font-family:'Space Mono',monospace;font-size:11px;opacity:0.7;"><span id="pieContacto">Contacto</span>: <a href="mailto:diario_xerecista@proton.me" style="color:var(--oro);text-decoration:none;">diario_xerecista@proton.me</a></span>
   </div>
 </footer>
@@ -2697,6 +2709,7 @@
           <img src="fotos/publicidad/lugo-distribuciones-carnicas-trim.png" alt="Distribuciones Cárnicas Garrido Lugo" onerror="this.style.display='none';var s=this.parentNode.querySelector('.ad-fallback');if(s){s.style.display='flex';}" style="width:100%;height:100%;object-fit:contain;">
           <span class="ad-fallback" style="display:none;width:100%;height:100%;box-sizing:border-box;align-items:center;justify-content:center;text-align:center;font-family:'Space Mono',monospace;font-size:11px;line-height:1.25;color:var(--tinta-suave);">Distribuciones Cárnicas<br>Garrido Lugo<br>608 394 823</span>
         </a>
+        <a class="ig-btn" href="https://www.instagram.com/diarioxerecista/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg><span><strong>${t('igSiguenos')}</strong><span>@diarioxerecista</span></span></a>
         <div class="tv-box">
           <div class="tv-box-head"><svg viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="3" fill="#FF0000"/><path d="M8 4l5 3-5 3z" fill="#fff"/></svg>Xerez TV</div>
           <div class="tv-box-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU9VoHXdJS772qYHpRNvYGSQ" title="Xerez TV" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -2905,6 +2918,7 @@
       calendarioIntro: 'Calendario oficial del Xerez CD en el Grupo IV de Segunda Federación. Temporada 2026/27. Los resultados se irán actualizando jornada a jornada.',
       clasificacionTitulo: 'Clasificación',
       clasificacionIntro: function(j, f){ return 'Temporada 2026/27' + (j ? (f ? ' · Clasificación provisional de la jornada ' + j + ' (falta' + (f===1?' 1 partido':'n ' + f + ' partidos') + ')' : ' · Clasificación tras la jornada ' + j) : '') + '. El Grupo IV de Segunda Federación reúne a clubes de Andalucía, Canarias y Extremadura. La tabla se actualiza al cerrarse cada jornada.'; },
+      igSiguenos: 'Síguenos en Instagram',
       contacto: 'Contacto', contactoIntro: '\u00bfTienes informaci\u00f3n, fotos o quieres colaborar con el Diario Xerecista? Escr\u00edbenos.'
     },
     en: {
@@ -2944,6 +2958,7 @@
       calendarioIntro: 'Official Xerez CD fixtures in Group IV of the Segunda Federación. 2026/27 season. Results will be updated matchday by matchday.',
       clasificacionTitulo: 'Standings',
       clasificacionIntro: function(j, f){ return '2026/27 season' + (j ? (f ? ' · Provisional standings for matchday ' + j + ' (' + f + ' match' + (f===1?'':'es') + ' still to play)' : ' · Standings after matchday ' + j) : '') + '. Group IV of the Segunda Federación brings together clubs from Andalusia, the Canary Islands and Extremadura. The table is updated as each matchday is completed.'; },
+      igSiguenos: 'Follow us on Instagram',
       contacto: 'Contact', contactoIntro: 'Got a tip, photos or want to contribute to Diario Xerecista? Get in touch.'
     }
   };
