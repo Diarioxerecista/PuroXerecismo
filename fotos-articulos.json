@@ -147,11 +147,6 @@
     "foto": "fotos/publicadas/xerez-linares-j13-celebracion-zequi.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   },
-  "art156": {
-    "foto": "fotos/publicadas/fali-abrazo-companero-archivo.jpg",
-    "creditoFoto": "Foto: Diario Xerecista",
-    "objectPosition": "center 25%"
-  },
   "art157": {
     "foto": "fotos/publicadas/xerez-donbenito-j3-pantoja-parada.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
@@ -239,5 +234,10 @@
     "foto": "fotos/publicadas/xerez-donbenito-j3-pantoja-parada.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 40%"
+  },
+  "art177": {
+    "foto": "fotos/publicadas/xerez-abel-segovia-sala-prensa-chapin.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 25%"
   }
 }
