@@ -280,6 +280,12 @@
   nav.mainnav .navbtn-x{height:34px;box-sizing:border-box;flex:none;}
   nav.mainnav .navbtn-ig{margin-left:6px;padding:6px 12px;}
   nav.mainnav .navbtn-ig svg{width:18px;height:18px;display:block;}
+  nav.mainnav .wrap{scrollbar-width:none;}
+  nav.mainnav .wrap::-webkit-scrollbar{display:none;}
+  @media (min-width:1000px){
+    nav.mainnav button[data-view]{padding-left:14px;padding-right:14px;}
+    nav.mainnav .navbtn-lang{margin:0 0 0 10px;}
+  }
   nav.mainnav .navbtn-lang{
     background:none;
     border:1px solid rgba(255,255,255,0.35);
