@@ -147,10 +147,6 @@
     "foto": "fotos/publicadas/xerez-linares-j13-celebracion-zequi.jpg",
     "creditoFoto": "Foto: Diario Xerecista"
   },
-  "art157": {
-    "foto": "fotos/publicadas/xerez-donbenito-j3-pantoja-parada.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art158": {
     "foto": "fotos/publicadas/xerez-barcelona-2009-valdes-bermejo.jpg",
     "creditoFoto": "Foto: archivo"
@@ -239,5 +235,10 @@
     "foto": "fotos/publicadas/xerez-abel-segovia-sala-prensa-chapin.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 25%"
+  },
+  "art178": {
+    "foto": "fotos/publicadas/atletico-central-xerez-j12-grada-xerecista.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 40%"
   }
 }
