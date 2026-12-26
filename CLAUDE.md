@@ -172,6 +172,7 @@ La portada necesita al menos 17 artículos no-"historias" (1 destacado + 4 en ba
 - index.html tiene una lista de respaldo `COLABORADORES_RESPALDO`: si se añade o quita un colaborador, cambiarlo también ahí. Un patrocinador nunca debe desaparecer de la portada por error.
 
 ## Portada (`index.html`)
+- Nieve de Navidad: `nieve.js` (solo portada, botón ❄ para quitarla); se apaga sola tras el 6/01/2027. Otro año: cambiar esa fecha en el archivo.
 - El himno NO suena solo al entrar (desde el 24/12/2026): solo con su botón.
 - Colaboradores: junto a los logos sale un único hueco "Tu negocio aquí →" (a Contacto) mientras haya menos de 3.
 - Cada artículo lleva, junto a "Compartir en 𝕏", el botón "Síguenos en Instagram" / "Follow us on Instagram" (`share-ig-btn`).
