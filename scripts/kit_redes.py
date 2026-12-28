@@ -59,7 +59,10 @@ def foto_archivo(clave, gana_xerez):
     fotos = sorted(f for f in os.listdir('fotos/publicadas')
                    if f.lower().endswith(('.jpg', '.jpeg')) and 'cadiz' not in f.lower()
                    and 'xerez' in f.lower() and re.search(r'-j\d+-', f.lower()))
-    alegres = [f for f in fotos if re.search(r'celebra|gol|saludo', f.lower())]
+    def gol_rival(f):  # xerez-badajoz-j2-gol-badajoz.jpg es un gol en contra: no vale para una victoria
+        m = re.match(r'(.+?)-j\d+-.*gol-([a-z]+)', f.lower())
+        return bool(m and m.group(2) != 'xerez' and m.group(2) in m.group(1).split('-'))
+    alegres = [f for f in fotos if re.search(r'celebra|gol|saludo', f.lower()) and not gol_rival(f)]
     lista = (alegres if gana_xerez and alegres else [f for f in fotos if f not in alegres] or fotos)
     i = int(hashlib.md5(clave.encode()).hexdigest(), 16) % len(lista)
     return os.path.join('fotos/publicadas', lista[i])
