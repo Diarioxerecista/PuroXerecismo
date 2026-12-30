@@ -151,10 +151,6 @@
     "foto": "fotos/publicadas/xerez-barcelona-2009-valdes-bermejo.jpg",
     "creditoFoto": "Foto: archivo"
   },
-  "art160": {
-    "foto": "fotos/publicadas/xerez-linares-j13-remate.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art161": {
     "foto": "fotos/publicadas/las-palmas-atletico-xerez-j14-corner.jpg",
     "creditoFoto": "Foto: Xerez CD",
@@ -241,5 +237,10 @@
     "foto": "fotos/publicadas/xerez-mijas-las-lagunas-j16-agarron.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 25%"
+  },
+  "art180": {
+    "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-julito-romero.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 10%"
   }
 }

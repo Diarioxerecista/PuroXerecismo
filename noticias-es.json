@@ -1177,23 +1177,6 @@
       "<div class=\"cc-clasi\"><span class=\"cc-flecha\">=</span><span class=\"cc-pos\">20.º</span><p><b>El Xerez sigue colista</b> de Primera División. Con la victoria, el Barcelona se marcha a cinco puntos del Real Madrid.<small>Clasificación de la jornada 15 de la temporada 2009/10</small></p></div>"
     ]
   },
-  "art160": {
-    "fecha": "2026-12-03",
-    "categoria": "noticia",
-    "eyebrow": "Xerez CD · Balance del mes",
-    "title": "El noviembre perfecto del Xerez: cinco victorias, doce goles a favor y uno en contra",
-    "lead": "El Xerez CD ha cerrado noviembre con pleno de victorias. El equipo de Abel Segovia ha ganado sus cinco partidos de liga del mes, con 15 puntos de 15, doce goles a favor y uno solo en contra, y se ha asentado en la segunda plaza del Grupo IV.",
-    "body": [
-      "El mes empezó el 1 de noviembre en Gran Canaria. En el campo del Tamaraceite (1-3), Zeki, Chuma y Guille encarrilaron el triunfo y el Xerez se reencontró con el gol. Andrés Rivero marcó el tanto local en el minuto 65, el único que encajaría el equipo en todo el mes.",
-      "Una semana después llegó la goleada en El Palmar ante el Atlético Sanluqueño (0-4). Julito firmó un hat-trick (52', 77' y 78') y Jaime López marcó el otro gol (76').",
-      "<strong>Dos victorias sin encajar, dentro y fuera</strong>",
-      "El 15 de noviembre, en el Pedro Garrido, el Xerez derrotó al Antoniano (2-0) con goles de Ismael y Mario antes del descanso. El 22, en el campo del Atlético Central (0-2), Chacartegui y Zeki resolvieron el partido en la primera parte.",
-      "El mes se cerró el 29 en Chapín ante el Linares Deportivo (1-0), con un gol de Zeki en el minuto 15.",
-      "<strong>Zeki y Julito, los goleadores del mes</strong>",
-      "Zeki, con tres goles, y Julito, con otros tres, lideraron la producción ofensiva de un mes en el que marcaron ocho jugadores distintos. Atrás, el equipo cerró noviembre con cuatro porterías a cero consecutivas.",
-      "Con este pleno, el Xerez es segundo con 24 puntos, empatado con el Estepona y a cuatro del líder, el Recreativo de Huelva. El equipo abre diciembre el domingo 6, a las 12:30, en el campo de Las Palmas Atlético."
-    ]
-  },
   "art161": {
     "fecha": "2026-12-06",
     "categoria": [
@@ -1591,6 +1574,26 @@
       "El calendario le deja al Xerez una oportunidad directa. El Recreativo visita Chapín en la jornada 27, prevista para el 21 de marzo. En la ida ganó 1-0, de modo que una victoria azulina por dos o más goles daría también al Xerez la ventaja en un empate a puntos entre ambos.",
       "Antes, el 7 de febrero, pasará por Jerez el Betis B, que tiene los mismos 29 puntos y un partido menos. La última jornada también puede tener peso: el Xerez la jugará en Badajoz, otro de los equipos empatados a 29.",
       "La primera cuenta llega <a href=\"/noticias/articulos/2026-12/el-xerez-ya-conoce-sus-horarios-de-enero-a-las-1700-en-puente-genil-y-a-las-1800-en-chapin/\">el 10 de enero en Puente Genil</a>. Con un margen de unas dos derrotas en 18 partidos, empezar el año perdiendo gastaría ya la mitad."
+    ]
+  },
+  "art180": {
+    "fecha": "2026-12-30",
+    "categoria": "noticia",
+    "eyebrow": "Xerez CD · Análisis",
+    "title": "Julito, el goleador de las segundas partes",
+    "lead": "El máximo goleador del Xerez en liga ha marcado sus cinco tantos después del descanso. El último, en el minuto 93, le dio el triunfo ante el Mijas en la despedida de 2026.",
+    "body": [
+      "Julito empezó la liga en el banquillo y la primera vuelta se acaba con él como máximo goleador del Xerez CD. Suma cinco tantos en dieciséis jornadas, dos más que Zeki y Chuma, y todos tienen algo en común: llegaron en la segunda parte.",
+      "<strong>Sus cinco goles</strong>",
+      "<div style=\"overflow-x:auto;margin:0 0 22px\"><table style=\"width:100%;border-collapse:collapse;font-size:15px\"><thead><tr><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:left\">Partido</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:center\">Minuto</th><th style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;font-size:12px;text-align:center\">Resultado</th></tr></thead><tbody><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Xerez - Tenerife B</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">55</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">2-1</td></tr><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Sanluqueño - Xerez</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">52, 77 y 78</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">0-4</td></tr><tr><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:left\">Xerez - Mijas</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">93</td><td style=\"padding:8px 6px;border-bottom:1px solid #d9d4c7;text-align:center\">2-1</td></tr></tbody></table></div>",
+      "El primero valió el empate <a href=\"/noticias/cronicas/2026-10/remontada-con-sufrimiento-el-xerez-cd-logra-sus-primeros-puntos-de-la-temporada-ante-el-tenerife-b/\">ante el Tenerife B</a>, en un partido que después ganó Chuma. <a href=\"/noticias/cronicas/2026-11/un-hat-trick-de-julito-desata-la-locura-en-el-palmar/\">Los tres de El Palmar</a> hicieron la mayor goleada azulina del curso. <a href=\"/noticias/cronicas/2026-12/julito-marca-en-el-93-para-hacer-justicia/\">El del Mijas</a>, en un balón disputado con un defensa, convirtió un empate en victoria cuando el partido se acababa.",
+      "<strong>Del banquillo a jugarlo todo</strong>",
+      "El extremo, de 26 años, llegó a finales de agosto procedente del UCAM Murcia. Fue suplente en las tres primeras jornadas. Desde la cuarta, en Huelva, ha sido titular en los trece partidos de liga.",
+      "También ha cambiado de sitio. Ha jugado en la banda y en la mediapunta, y las lesiones lo han llevado a la punta del ataque. Allí jugó <a href=\"/noticias/cronicas/2026-12/el-xerez-se-deja-dos-puntos-en-sevilla-y-no-aprovecha-el-empate-del-recre/\">ante el Sevilla Atlético</a>, con Chuma de baja.",
+      "<strong>Un equipo que marca más tras el descanso</strong>",
+      "Lo de Julito encaja con lo que hace el equipo. De los 20 goles del Xerez en liga, 12 han llegado en la segunda parte, y seis de ellos a partir del minuto 75.",
+      "La otra lectura es menos cómoda. Uno de cada cuatro goles del Xerez es suyo, y no es un delantero centro. Entre los que sí lo son, Chuma lleva tres y Rubén Mesa no ha marcado en liga. Por eso <a href=\"/noticias/articulos/2026-12/el-xerez-tiene-cerrada-la-renovacion-de-raul-lopez-y-trabaja-en-la-llegada-de-un-delantero-en-enero/\">el club busca un nueve en enero</a>.",
+      "El Xerez vuelve el 10 de enero en Puente Genil. Julito llegará con cinco goles y sin haber marcado todavía antes del descanso."
     ]
   }
 }

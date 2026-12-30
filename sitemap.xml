@@ -694,24 +694,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/historias/2026-12/el-barcelona-de-messi-gana-en-chapin-sin-brillo/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/el-noviembre-perfecto-del-xerez-cinco-victorias-doce-goles-a-favor-y-uno-en-contra/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-noviembre-perfecto-del-xerez-cinco-victorias-doce-goles-a-favor-y-uno-en-contra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerezs-perfect-november-five-wins-twelve-goals-scored-and-one-conceded/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-noviembre-perfecto-del-xerez-cinco-victorias-doce-goles-a-favor-y-uno-en-contra/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerezs-perfect-november-five-wins-twelve-goals-scored-and-one-conceded/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-noviembre-perfecto-del-xerez-cinco-victorias-doce-goles-a-favor-y-uno-en-contra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerezs-perfect-november-five-wins-twelve-goals-scored-and-one-conceded/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-noviembre-perfecto-del-xerez-cinco-victorias-doce-goles-a-favor-y-uno-en-contra/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/cronicas/2026-12/dos-puntos-que-se-escapan-en-las-palmas/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1052,5 +1034,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/las-cuentas-del-xerez-para-ser-primero-75-puntos-si-el-recreativo-no-afloja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/what-xerez-need-to-finish-top-75-points-if-recreativo-do-not-slip/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/las-cuentas-del-xerez-para-ser-primero-75-puntos-si-el-recreativo-no-afloja/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/julito-el-goleador-de-las-segundas-partes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/julito-el-goleador-de-las-segundas-partes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/julito-the-second-half-scorer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/julito-el-goleador-de-las-segundas-partes/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/julito-the-second-half-scorer/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/julito-el-goleador-de-las-segundas-partes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/julito-the-second-half-scorer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/julito-el-goleador-de-las-segundas-partes/"/>
   </url>
 </urlset>
