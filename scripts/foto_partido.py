@@ -3,6 +3,7 @@
 Uso (desde la raíz del repo):  python3 -I scripts/foto_partido.py
 - foto-partido.json: {"fotos": [ {jornada, fecha, partido, foto, objectPosition?, titulo, pie, titulo_en, pie_en, cronica?} ]}
   La más reciente primero (la portada muestra la primera).
+- Foto especial (Copa, foto del año): rotulo/rotulo_en y etiqueta en lugar de la jornada, clave (para ?j= y la imagen de redes) y publicada (fecha del sitemap).
 - Escribe la-foto-del-partido/index.html y en/la-foto-del-partido/index.html y añade ambas URLs a sitemap.xml si faltan.
 """
 import html, json, os, urllib.parse
@@ -63,7 +64,9 @@ def page(en):
     for i, f in enumerate(fotos):
         tit = f.get('titulo_en') if en and f.get('titulo_en') else f['titulo']
         pie = f.get('pie_en') if en and f.get('pie_en') else f.get('pie', '')
-        lab = f"{T('Jornada', 'Matchday')} {f['jornada']} · {f['partido']}"
+        rot = (f.get('rotulo_en') if en else None) or f.get('rotulo')
+        jor = f.get('etiqueta') or f"{T('Jornada', 'Matchday')} {f['jornada']}"
+        lab = (f'{rot} · ' if rot else '') + f"{jor} · {f['partido']}"
         cr = ''
         if f.get('cronica'):
             s = (slugs_en if en else slugs_es).get(f['cronica'])
@@ -75,7 +78,7 @@ def page(en):
                f'<small>{T("Foto: Diario Xerecista", "Photo: Diario Xerecista")} · {fecha(f["fecha"], en)}</small>{cr}</div>')
         if i == 0:
             # ?j=N: enlace distinto cada semana para que X no reutilice la tarjeta de la foto anterior
-            texto_x = f"📸 {titulo} · {T('Jornada', 'Matchday')} {f['jornada']}: {tit}\n\n{url}?j={f['jornada']}\n\n#XerezCD"
+            texto_x = f"📸 {rot or titulo} · {jor}: {tit}\n\n{url}?j={f.get('clave') or f['jornada']}\n\n#XerezCD"
             share = 'https://x.com/intent/tweet?text=' + urllib.parse.quote(texto_x, safe='')
             txt = txt[:-6] + f'<a class="fp-x-btn share-x-btn" href="{share}" target="_blank" rel="noopener">{T("Compartir en 𝕏", "Share on 𝕏")}</a></div>'
         cards.append(f'<article class="{"fp-dest" if i == 0 else "fp-card"}">{img}{txt}</article>')
@@ -87,7 +90,7 @@ def page(en):
     og = f'{BASE}/{fotos[0]["foto"]}' if fotos else f'{BASE}/fotos/logo-diario-xerecista.png'
     og_dim = ''
     if fotos:
-        redes = f'fotos/redes/foto-partido-j{fotos[0]["jornada"]}-{"en" if en else "es"}.jpg'
+        redes = f'fotos/redes/foto-partido-j{fotos[0].get("clave") or fotos[0]["jornada"]}-{"en" if en else "es"}.jpg'
         if os.path.exists(redes):
             og = f'{BASE}/{redes}'
             og_dim = '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
@@ -150,7 +153,7 @@ for en, d in ((False, 'la-foto-del-partido'), (True, 'en/la-foto-del-partido')):
 
 sm = open('sitemap.xml', encoding='utf-8').read()
 if URL_ES not in sm:
-    last = fotos[0]['fecha'] if fotos else ''
+    last = (fotos[0].get('publicada') or fotos[0]['fecha']) if fotos else ''
     blk = ''
     for u in (URL_ES, URL_EN):
         blk += f'''<url>
@@ -166,7 +169,7 @@ if URL_ES not in sm:
     open('sitemap.xml', 'w', encoding='utf-8').write(sm.replace('</urlset>', '  ' + blk.strip() + '\n</urlset>'))
 else:
     import re
-    last = fotos[0]['fecha'] if fotos else None
+    last = (fotos[0].get('publicada') or fotos[0]['fecha']) if fotos else None
     if last:
         sm = re.sub(r'(<loc>' + re.escape(URL_ES) + r'</loc>.*?<lastmod>)[^<]*', r'\g<1>' + last, sm, flags=re.S)
         sm = re.sub(r'(<loc>' + re.escape(URL_EN) + r'</loc>.*?<lastmod>)[^<]*', r'\g<1>' + last, sm, flags=re.S)

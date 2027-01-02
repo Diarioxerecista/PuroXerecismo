@@ -1,6 +1,22 @@
 {
   "fotos": [
     {
+      "rotulo": "La foto del año",
+      "rotulo_en": "Photo of the year",
+      "etiqueta": "Copa del Rey",
+      "clave": "2026",
+      "publicada": "2027-01-02",
+      "fecha": "2026-10-29",
+      "partido": "Xerez CD 1-3 Cádiz",
+      "foto": "fotos/publicadas/xerez-cadiz-copa-aficion-chapin-llena.jpg",
+      "objectPosition": "70% 50%",
+      "titulo": "Chapín, noche de Copa",
+      "pie": "El Xerez cayó ante el Cádiz, pero Chapín volvió a parecerse al de sus mejores noches. Esto también es 2026.",
+      "titulo_en": "Chapín, a Copa night",
+      "pie_en": "Xerez lost to Cádiz, but Chapín looked once again like it did on its greatest nights. This, too, is 2026.",
+      "cronica": "art116"
+    },
+    {
       "jornada": 16,
       "fecha": "2026-12-20",
       "partido": "Xerez CD 2-1 Mijas",

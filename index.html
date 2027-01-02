@@ -2830,7 +2830,7 @@
     const titulo = en && f.titulo_en ? f.titulo_en : f.titulo;
     const enlace = en ? 'en/la-foto-del-partido/' : 'la-foto-del-partido/';
     box.innerHTML = '<a class="fdp" href="'+enlace+'">'
-      + '<div class="fdp-cab"><span class="fdp-tit">\ud83d\udcf8 '+t('fdpTitulo')+'</span><span class="fdp-j">'+(en?'MD':'J')+f.jornada+' \u00b7 '+escAttr(f.partido)+'</span></div>'
+      + '<div class="fdp-cab"><span class="fdp-tit">\ud83d\udcf8 '+(f.rotulo ? escAttr(en && f.rotulo_en ? f.rotulo_en : f.rotulo) : t('fdpTitulo'))+'</span><span class="fdp-j">'+(f.etiqueta ? escAttr(f.etiqueta) : (en?'MD':'J')+f.jornada)+' \u00b7 '+escAttr(f.partido)+'</span></div>'
       + '<div class="fdp-img"><img src="'+escAttr(f.foto)+'" alt="'+escAttr(titulo)+'" loading="lazy" style="object-position:'+escAttr(f.objectPosition||'center 30%')+'">'
       + '<div class="fdp-velo"><span>'+escAttr(titulo)+'</span></div></div>'
       + '<div class="fdp-ver">'+t('fdpVerTodas')+' \u2192</div></a>';
