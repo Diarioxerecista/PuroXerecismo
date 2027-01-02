@@ -712,24 +712,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/cronicas/2026-12/dos-puntos-que-se-escapan-en-las-palmas/"/>
   </url>
   <url>
-    <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-solo-ha-ganado-a-uno-de-los-ocho-primeros/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-solo-ha-ganado-a-uno-de-los-ocho-primeros/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-beaten-only-one-of-the-top-eight/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-solo-ha-ganado-a-uno-de-los-ocho-primeros/"/>
-  </url>
-  <url>
-    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-beaten-only-one-of-the-top-eight/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-solo-ha-ganado-a-uno-de-los-ocho-primeros/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerez-have-beaten-only-one-of-the-top-eight/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-xerez-solo-ha-ganado-a-uno-de-los-ocho-primeros/"/>
-  </url>
-  <url>
     <loc>https://www.diarioxerecista.es/noticias/articulos/2026-12/galiano-el-entrenador-del-xerez-la-pasada-temporada-se-cruza-con-abel-segovia-en-el-sevilla-atletico-xerez/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1052,5 +1034,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-2026-del-xerez-61-puntos-tres-entrenadores-y-un-ascenso-pendiente/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2026-12/xerezs-2026-61-points-three-managers-and-a-promotion-still-to-come/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2026-12/el-2026-del-xerez-61-puntos-tres-entrenadores-y-un-ascenso-pendiente/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/noticias/articulos/2027-01/dos-cocos-para-empezar-el-ano-puente-genil-y-estepona/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2027-01/dos-cocos-para-empezar-el-ano-puente-genil-y-estepona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2027-01/two-bogey-teams-to-start-the-year-puente-genil-and-estepona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2027-01/dos-cocos-para-empezar-el-ano-puente-genil-y-estepona/"/>
+  </url>
+  <url>
+    <loc>https://www.diarioxerecista.es/en/noticias/articulos/2027-01/two-bogey-teams-to-start-the-year-puente-genil-and-estepona/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.diarioxerecista.es/noticias/articulos/2027-01/dos-cocos-para-empezar-el-ano-puente-genil-y-estepona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.diarioxerecista.es/en/noticias/articulos/2027-01/two-bogey-teams-to-start-the-year-puente-genil-and-estepona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.diarioxerecista.es/noticias/articulos/2027-01/dos-cocos-para-empezar-el-ano-puente-genil-y-estepona/"/>
   </url>
 </urlset>

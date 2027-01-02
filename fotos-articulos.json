@@ -156,10 +156,6 @@
     "creditoFoto": "Foto: Xerez CD",
     "objectPosition": "center 30%"
   },
-  "art163": {
-    "foto": "fotos/publicadas/xerez-linares-j13-ruben-mesa.jpg",
-    "creditoFoto": "Foto: Diario Xerecista"
-  },
   "art164": {
     "foto": "fotos/publicadas/sevilla-atletico-xerez-j15-galiano-abel.jpg",
     "creditoFoto": "Fotos: Sevilla FC / Diario Xerecista"
@@ -243,5 +239,10 @@
     "foto": "fotos/publicadas/xerez-mijas-las-lagunas-j16-pina.jpg",
     "creditoFoto": "Foto: Diario Xerecista",
     "objectPosition": "center 45%"
+  },
+  "art182": {
+    "foto": "fotos/publicadas/estepona-xerez-j1-disputa.jpg",
+    "creditoFoto": "Foto: Diario Xerecista",
+    "objectPosition": "center 30%"
   }
 }
